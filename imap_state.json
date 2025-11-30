@@ -1,0 +1,4036 @@
+{
+  "folders": {
+    "INBOX": {
+      "folder_name": "INBOX",
+      "uidvalidity": 1713503236,
+      "highest_uid": 528,
+      "messages": {
+        "129": {
+          "uid": 129,
+          "subject": "[Slack] Entegrasources updates for the week of September 15th, 2024",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 23 Sep 2024 05:07:19 +0000",
+          "seen": true,
+          "message_id": "<010001921d46ea4b-9e889d4d-efbc-4996-8fd6-c1d35d4644e3-000000@email.amazonses.com>"
+        },
+        "337": {
+          "uid": 337,
+          "subject": "[Alert] Certificate transparency monitoring for writemycdr.com",
+          "from": "\"Cloudflare\" <noreply@notify.cloudflare.com>",
+          "date": "Sat, 12 Jul 2025 19:36:37 +0000",
+          "seen": true,
+          "message_id": "<7F.BE.47523.549B2786@i-0d1b7a0e8d2ccfeb2.mta1vrest.sd.prd.sparkpost>"
+        },
+        "288": {
+          "uid": 288,
+          "subject": "Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Sun, 25 May 2025 03:53:12 +0000",
+          "seen": true,
+          "message_id": "<010001970592bc44-4bef678d-c4d4-4cbe-8822-db03a55b962a-000000@email.amazonses.com>"
+        },
+        "524": {
+          "uid": 524,
+          "subject": "Medical report Pawan Ojha",
+          "from": "Pawan Ojha <pawnaojha111@gmail.com>",
+          "date": "Sun, 30 Nov 2025 13:46:02 +0545",
+          "seen": true,
+          "message_id": "<CABsv+Pq4aXcnm9fWD3GGXOmt_A9Do9ocGew9yKdbAP7+obd7jg@mail.gmail.com>"
+        },
+        "439": {
+          "uid": 439,
+          "subject": "Secure link to log in to Claude.ai |  2025-11-08 14:26:05",
+          "from": "Anthropic <no-reply-uIBcW0n5eLZtj0AyEFMcWg@mail.anthropic.com>",
+          "date": "Sat, 08 Nov 2025 08:41:05 +0000 (UTC)",
+          "seen": true,
+          "message_id": "<u7whKYbXSyyi8-Cju7gs2w@geopod-ismtpd-14>"
+        },
+        "272": {
+          "uid": 272,
+          "subject": "Subash  Chaudhary just joined your workspace!",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Tue, 22 Apr 2025 04:22:52 +0000",
+          "seen": true,
+          "message_id": "<010101965bbc0b4a-bb6a8ef3-368c-46ad-a343-7f6933495ded-000000@us-west-2.amazonses.com>"
+        },
+        "475": {
+          "uid": 475,
+          "subject": "Secure link to log in to Claude.ai |  2025-11-25 15:54:40",
+          "from": "Anthropic <no-reply-3M7VX4Ht4YYlXRHQdH83WQ@mail.anthropic.com>",
+          "date": "Tue, 25 Nov 2025 10:09:40 +0000 (UTC)",
+          "seen": true,
+          "message_id": "<nYastMlWQZm-9eI7CC04mg@geopod-ismtpd-13>"
+        },
+        "335": {
+          "uid": 335,
+          "subject": "Brave Search API login attempt",
+          "from": "Brave Search API <search-api@brave.com>",
+          "date": "Thu, 10 Jul 2025 07:45:34 +0000",
+          "seen": true,
+          "message_id": "<01010197f34c04f1-de270f0d-d769-4e60-8c74-bb2e48ef6ef0-000000@us-west-2.amazonses.com>"
+        },
+        "93": {
+          "uid": 93,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Thu, 22 Aug 2024 01:49:13 +0000",
+          "seen": false,
+          "message_id": "<0101019177c60c4b-000386ba-1540-49fd-a911-890b5720c2ac-000000@us-west-2.amazonses.com>"
+        },
+        "348": {
+          "uid": 348,
+          "subject": "Is this goodbye?",
+          "from": "LastPass <replies@m.lastpass.com>",
+          "date": "Sun, 20 Jul 2025 09:01:47 -0500 (CDT)",
+          "seen": true,
+          "message_id": "<1598654813.111839160.1753020107586@abmktmail-batch1m.marketo.org>"
+        },
+        "180": {
+          "uid": 180,
+          "subject": "[Slack] Entegrasources updates for the week of December 1st, 2024",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 9 Dec 2024 05:14:34 +0000",
+          "seen": false,
+          "message_id": "<01000193a9d736e0-f754fd35-7598-4aa5-92c4-1623962a7d12-000000@email.amazonses.com>"
+        },
+        "447": {
+          "uid": 447,
+          "subject": "[Alert] Certificate transparency monitoring for writemycdr.com",
+          "from": "\"Cloudflare\" <noreply@notify.cloudflare.com>",
+          "date": "Sat, 15 Nov 2025 09:22:55 +0000",
+          "seen": true,
+          "message_id": "<21.A9.22611.F6648196@i-083488de72b6480b3.mta1vrest.sd.prd.sparkpost>"
+        },
+        "326": {
+          "uid": 326,
+          "subject": "[Slack] Entegrasources updates for the week of June 29th, 2025",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 7 Jul 2025 04:46:13 +0000",
+          "seen": true,
+          "message_id": "<01000197e334bb15-44760261-ae14-4e39-a413-5df45edad710-000000@email.amazonses.com>"
+        },
+        "360": {
+          "uid": 360,
+          "subject": "[Alert] Certificate transparency monitoring for writemycdr.com",
+          "from": "\"Cloudflare\" <noreply@notify.cloudflare.com>",
+          "date": "Wed, 30 Jul 2025 15:24:18 +0000",
+          "seen": true,
+          "message_id": "<BC.32.10416.2293A886@i-04cf2d7f4a46e18c8.mta1vrest.sd.prd.sparkpost>"
+        },
+        "71": {
+          "uid": 71,
+          "subject": "[Slack] Kshitiz Sapkota sent you a message",
+          "from": "Slack <notification@slack.com>",
+          "date": "Wed, 17 Jul 2024 05:51:34 +0000",
+          "seen": true,
+          "message_id": "<01010190bf3efaec-1b0391ad-609d-4cb1-970b-a925643d8225-000000@us-west-2.amazonses.com>"
+        },
+        "98": {
+          "uid": 98,
+          "subject": "[Slack] Asmita Aryal mentioned you in #general",
+          "from": "Slack <notification@slack.com>",
+          "date": "Fri, 30 Aug 2024 07:51:33 +0000",
+          "seen": false,
+          "message_id": "<01010191a244a75a-b7e2cc4b-68ce-4ed9-885d-26e33c0d4e42-000000@us-west-2.amazonses.com>"
+        },
+        "62": {
+          "uid": 62,
+          "subject": "[Slack] Entegrasources updates for the week of June 16th, 2024",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 24 Jun 2024 04:50:44 +0000",
+          "seen": true,
+          "message_id": "<01000190489504c3-6f804a57-aa3d-4f01-a097-e58bcda71107-000000@email.amazonses.com>"
+        },
+        "237": {
+          "uid": 237,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Tue, 25 Feb 2025 02:25:23 +0000",
+          "seen": false,
+          "message_id": "<010101953aec5d7f-99455b47-b067-4698-aa86-98fac121bb77-000000@us-west-2.amazonses.com>"
+        },
+        "388": {
+          "uid": 388,
+          "subject": "Re: Test",
+          "from": "Jasmin Kaur <jasmin@cdrreportwriters.com>",
+          "date": "Fri, 12 Sep 2025 10:53:22 +0000",
+          "seen": true,
+          "message_id": "<C6NUISRQ6RU4.YN9JQZKCQKKZ1@mailcore-5fffd68cb-qxvz2>"
+        },
+        "136": {
+          "uid": 136,
+          "subject": "Alisa Raut just joined your workspace!",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Tue, 1 Oct 2024 06:17:22 +0000",
+          "seen": false,
+          "message_id": "<0100019246b9ea6f-d9f5f1a0-d52c-4a14-b960-70c809f263ef-000000@email.amazonses.com>"
+        },
+        "223": {
+          "uid": 223,
+          "subject": "Your n8n trial has ended",
+          "from": "n8n.io <hello@info.n8n.io>",
+          "date": "Mon, 03 Feb 2025 03:13:05 +0000",
+          "seen": true,
+          "message_id": "<20250203031305.0717a938501ea8a5@cio56699.info.n8n.io>"
+        },
+        "312": {
+          "uid": 312,
+          "subject": "Your account has been accessed from a new IP address",
+          "from": "\"Cloudflare\" <noreply@notify.cloudflare.com>",
+          "date": "Sun, 22 Jun 2025 01:54:32 +0000",
+          "seen": true,
+          "message_id": "<60.E0.43705.85267586@i-09e473cab3b99dff6.mta1vrest.sd.prd.sparkpost>"
+        },
+        "167": {
+          "uid": 167,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Wed, 20 Nov 2024 04:03:34 +0000",
+          "seen": false,
+          "message_id": "<0100019347bd63a7-caed9bf2-4f41-4981-8bb9-3f883720e82d-000000@email.amazonses.com>"
+        },
+        "171": {
+          "uid": 171,
+          "subject": "Slack confirmation code: N3U-EGV",
+          "from": "Slack <no-reply-PMb077xmlCCv1Icp8mD5M2xt@slack.com>",
+          "date": "Sun, 24 Nov 2024 03:21:06 +0000",
+          "seen": true,
+          "message_id": "<010101935c2ff268-ef1a5a5c-91a9-4b81-a2f9-71f2bdb770cc-000000@us-west-2.amazonses.com>"
+        },
+        "77": {
+          "uid": 77,
+          "subject": "Slack confirmation code: I3F-IB9",
+          "from": "Slack <no-reply-gbmMNIHsSOuYE5dyrH8avfdD@slack.com>",
+          "date": "Thu, 8 Aug 2024 06:16:38 +0000",
+          "seen": true,
+          "message_id": "<0101019130a1d59c-6e80e050-44ef-4d63-9daf-90835baa11c5-000000@us-west-2.amazonses.com>"
+        },
+        "403": {
+          "uid": 403,
+          "subject": "[Alert] Certificate transparency monitoring for writemycdr.com",
+          "from": "\"Cloudflare\" <noreply@notify.cloudflare.com>",
+          "date": "Sat, 04 Oct 2025 23:59:39 +0000",
+          "seen": true,
+          "message_id": "<5B.13.30755.BE4B1E86@i-01b0beb78083d1183.mta1vrest.sd.prd.sparkpost>"
+        },
+        "329": {
+          "uid": 329,
+          "subject": "Verify your n8n account",
+          "from": "n8n.io <noreply@transactional.n8n.io>",
+          "date": "Thu, 10 Jul 2025 01:10:28 +0000",
+          "seen": true,
+          "message_id": "<20250710011027.c818e840ff033af5@cio56699.transactional.n8n.io>"
+        },
+        "5": {
+          "uid": 5,
+          "subject": "Sandhya Gautam has invited you to work with them in Slack",
+          "from": "Slack <no-reply-s8zFobPE1OZ9J33zNQFmZtab@slack.com>",
+          "date": "Fri, 19 Apr 2024 06:08:42 +0000",
+          "seen": true,
+          "message_id": "<0101018ef4f8af53-d519105f-7fd8-4c57-848a-ad3cd593b2d8-000000@us-west-2.amazonses.com>"
+        },
+        "15": {
+          "uid": 15,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Mon, 22 Apr 2024 02:24:52 +0000",
+          "seen": true,
+          "message_id": "<0101018f039ed722-115dcb60-a708-4087-9e50-cf45f6ced876-000000@us-west-2.amazonses.com>"
+        },
+        "50": {
+          "uid": 50,
+          "subject": "[Slack] Asmita Aryal mentioned you in #general",
+          "from": "Slack <notification@slack.com>",
+          "date": "Tue, 4 Jun 2024 05:07:45 +0000",
+          "seen": true,
+          "message_id": "<0101018fe1a56cb6-6c47aa87-07cd-4de3-8b9f-78782adf3b5e-000000@us-west-2.amazonses.com>"
+        },
+        "55": {
+          "uid": 55,
+          "subject": "Sunita Tamang just joined your workspace!",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Wed, 12 Jun 2024 04:44:25 +0000",
+          "seen": true,
+          "message_id": "<010001900ac2ef5c-728e29e2-66d8-4cd9-b1e8-cde8e76cc440-000000@email.amazonses.com>"
+        },
+        "212": {
+          "uid": 212,
+          "subject": "[Slack] Entegrasources updates for the week of January 12th, 2025",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 20 Jan 2025 04:36:04 +0000",
+          "seen": false,
+          "message_id": "<0100019481ff1033-652b1c70-5ea8-4caf-bfdb-8f6657041570-000000@email.amazonses.com>"
+        },
+        "19": {
+          "uid": 19,
+          "subject": "Give your quick reaction using emojis 🎉",
+          "from": "\"Slack\" <no-reply@email.slackhq.com>",
+          "date": "Tue, 23 Apr 2024 17:32:24 -0600",
+          "seen": true,
+          "message_id": "<e3aad06e-a623-402d-b3f5-3f39bc9fd7bc@ind1s01mta1234.xt.local>"
+        },
+        "344": {
+          "uid": 344,
+          "subject": "Warning letter",
+          "from": "hr.ops@entegrasources.com.np",
+          "date": "Sun, 13 Jul 2025 22:19:33 -0400",
+          "seen": true,
+          "message_id": "<10e9e076742ebf22cd5e80a60222dd9d@entegrasources.com.np>"
+        },
+        "246": {
+          "uid": 246,
+          "subject": "Asmita Aryal sent you messages",
+          "from": "\"Entegrasources (via Slack)\" <notification@slack.com>",
+          "date": "Thu, 6 Mar 2025 03:15:42 +0000",
+          "seen": false,
+          "message_id": "<010001956973aa39-45680636-d64d-4501-84ff-00552e790a1b-000000@email.amazonses.com>"
+        },
+        "469": {
+          "uid": 469,
+          "subject": "Brother, college issue",
+          "from": "Pawan Ojha <pawnaojha111@gmail.com>",
+          "date": "Tue, 25 Nov 2025 08:05:36 +0545",
+          "seen": true,
+          "message_id": "<CABsv+Pouu0LLdeA1ToOP9FJ=4mLXbTD4gqKzu-ARR1wmMH=dtw@mail.gmail.com>"
+        },
+        "297": {
+          "uid": 297,
+          "subject": "Never type a password again",
+          "from": "LastPass <replies@m.lastpass.com>",
+          "date": "Fri, 6 Jun 2025 09:01:28 -0500 (CDT)",
+          "seen": true,
+          "message_id": "<922028696.196904499.1749218488213@abmktmail-batch1m.marketo.org>"
+        },
+        "519": {
+          "uid": 519,
+          "subject": "Secure link to log in to Claude.ai |  2025-11-30 07:58:24",
+          "from": "Anthropic <no-reply-3hxPMVLdLoFiizXwQ0MpYA@mail.anthropic.com>",
+          "date": "Sun, 30 Nov 2025 02:13:25 +0000 (UTC)",
+          "seen": true,
+          "message_id": "<Jy44pVmXTJGvqXM6gPCAMQ@geopod-ismtpd-7>"
+        },
+        "152": {
+          "uid": 152,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Mon, 28 Oct 2024 07:06:22 +0000",
+          "seen": false,
+          "message_id": "<01000192d1f27bbb-3a8fd9d2-2320-4f1a-b45e-7a0234d30a37-000000@email.amazonses.com>"
+        },
+        "465": {
+          "uid": 465,
+          "subject": "Re: This is a test mail",
+          "from": "Pawan Ojha <pawnaojha111@gmail.com>",
+          "date": "Mon, 24 Nov 2025 18:07:30 +0545",
+          "seen": true,
+          "message_id": "<CABsv+Pp=cqS4f0JbuT52Tz3jxbdV=JMFN9hrZQc_iuL9_9=BtA@mail.gmail.com>"
+        },
+        "314": {
+          "uid": 314,
+          "subject": "Your trial of Slack’s Pro plan has ended",
+          "from": "Slack <no-reply@slack.com>",
+          "date": "Mon, 23 Jun 2025 09:12:17 +0000",
+          "seen": true,
+          "message_id": "<010101979c0f4a58-1c2bc246-747a-407a-bb13-7c5bd6c520b1-000000@us-west-2.amazonses.com>"
+        },
+        "307": {
+          "uid": 307,
+          "subject": "Keep going, continue account set-up!",
+          "from": "LastPass <replies@m.lastpass.com>",
+          "date": "Thu, 12 Jun 2025 08:50:30 -0500 (CDT)",
+          "seen": true,
+          "message_id": "<1891480972.286087625.1749736230088@abmktmail-batch1n.marketo.org>"
+        },
+        "394": {
+          "uid": 394,
+          "subject": "Re: [7-5619000039084]",
+          "from": "noreply@google.com",
+          "date": "Sun, 21 Sep 2025 13:39:08 -0700",
+          "seen": true,
+          "message_id": "<08p11g00000000048sjdi60019f3nox6smjadhh74o30c1g6csj0e1k@mail.gmail.com>"
+        },
+        "461": {
+          "uid": 461,
+          "subject": "Report domain: cclhub.com.au Submitter: google.com Report-ID: 5111105348202449953",
+          "from": "noreply-dmarc-support@google.com",
+          "date": "Sat, 22 Nov 2025 15:59:59 -0800",
+          "seen": true,
+          "message_id": "<5111105348202449953@google.com>"
+        },
+        "169": {
+          "uid": 169,
+          "subject": "Invitation to join as user | KrispCall",
+          "from": "Acadle Notifications <noreply@in.acadle.com>",
+          "date": "Fri, 22 Nov 2024 05:13:29 +0000",
+          "seen": true,
+          "message_id": "<01090193524a1f8c-baae5aa1-385e-4cef-a6cf-ac3d0f9a5782-000000@ap-south-1.amazonses.com>"
+        },
+        "315": {
+          "uid": 315,
+          "subject": "Add another layer of security",
+          "from": "LastPass <replies@m.lastpass.com>",
+          "date": "Mon, 23 Jun 2025 09:02:05 -0500 (CDT)",
+          "seen": true,
+          "message_id": "<251907476.31063076.1750687325482@abmktmail-batch1h.marketo.org>"
+        },
+        "130": {
+          "uid": 130,
+          "subject": "[Slack] Asmita Aryal mentioned you in #general",
+          "from": "Slack <notification@slack.com>",
+          "date": "Thu, 26 Sep 2024 01:56:50 +0000",
+          "seen": false,
+          "message_id": "<010001922c0b985c-41f2b7aa-53c7-43b5-ad2b-100dbb44b24b-000000@email.amazonses.com>"
+        },
+        "264": {
+          "uid": 264,
+          "subject": "[Slack] Binita gurung sent you a message",
+          "from": "Slack <notification@slack.com>",
+          "date": "Tue, 8 Apr 2025 03:05:39 +0000",
+          "seen": true,
+          "message_id": "<01010196135c5047-a60d0600-5006-4d04-a5f8-b42be50042b9-000000@us-west-2.amazonses.com>"
+        },
+        "115": {
+          "uid": 115,
+          "subject": "[Slack] Asmita Aryal mentioned you in #general",
+          "from": "Slack <notification@slack.com>",
+          "date": "Thu, 12 Sep 2024 08:13:10 +0000",
+          "seen": false,
+          "message_id": "<01010191e54b1d7b-8c274fb9-cdf8-4b11-9be3-095a1673d4cc-000000@us-west-2.amazonses.com>"
+        },
+        "23": {
+          "uid": 23,
+          "subject": "[Slack] Entegrasources updates for the week of April 21st, 2024",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 29 Apr 2024 04:49:48 +0000",
+          "seen": true,
+          "message_id": "<0101018f28300db1-4d25d59b-9b57-499d-9500-fad21898621b-000000@us-west-2.amazonses.com>"
+        },
+        "396": {
+          "uid": 396,
+          "subject": "[Alert] Certificate transparency monitoring for writemycdr.com",
+          "from": "\"Cloudflare\" <noreply@notify.cloudflare.com>",
+          "date": "Sat, 27 Sep 2025 17:08:50 +0000",
+          "seen": true,
+          "message_id": "<63.B9.26230.22A18D86@i-082f532f7e248c6ae.mta1vrest.sd.prd.sparkpost>"
+        },
+        "156": {
+          "uid": 156,
+          "subject": "Anima Adhikari just joined your workspace!",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 4 Nov 2024 06:50:20 +0000",
+          "seen": true,
+          "message_id": "<01000192f5f0515b-c8727bce-9e99-4b32-8bba-d92b4d5b2626-000000@email.amazonses.com>"
+        },
+        "298": {
+          "uid": 298,
+          "subject": "Let LastPass remember and fill your passwords",
+          "from": "LastPass <replies@m.lastpass.com>",
+          "date": "Sun, 8 Jun 2025 08:50:46 -0500 (CDT)",
+          "seen": true,
+          "message_id": "<1703734255.211782265.1749390646957@abmktmail-batch1d.marketo.org>"
+        },
+        "213": {
+          "uid": 213,
+          "subject": "[Hugging Face] Click this link to confirm your email address",
+          "from": "huggingface <website@huggingface.co>",
+          "date": "Thu, 23 Jan 2025 08:44:56 +0000",
+          "seen": false,
+          "message_id": "<010001949255fc83-fd7513a3-119d-463c-b75d-187ee45048ce-000000@email.amazonses.com>"
+        },
+        "341": {
+          "uid": 341,
+          "subject": "[Alert] Certificate transparency monitoring for writemycdr.com",
+          "from": "\"Cloudflare\" <noreply@notify.cloudflare.com>",
+          "date": "Sun, 13 Jul 2025 01:32:07 +0000",
+          "seen": true,
+          "message_id": "<C0.7A.53180.79C03786@i-0d5343c9b37fa1e41.mta3vrest.sd.prd.sparkpost>"
+        },
+        "381": {
+          "uid": 381,
+          "subject": "Confirm your business email",
+          "from": "\"Facebook\" <notification@facebookmail.com>",
+          "date": "Sun, 7 Sep 2025 19:31:18 -0700",
+          "seen": true,
+          "message_id": "<3ee368c8-a015-44d0-ac9c-fce628405a99@facebookmail.com>"
+        },
+        "414": {
+          "uid": 414,
+          "subject": "This is a Test Mail. Do not reply",
+          "from": "Arun Lohani <arun.lohani@entegrasources.com.np>",
+          "date": "Thu, 16 Oct 2025 09:06:51 +0545",
+          "seen": true,
+          "message_id": "<e338b957-46ea-4ff9-ab33-7714230ba58c@entegrasources.com.np>"
+        },
+        "398": {
+          "uid": 398,
+          "subject": "[6-8263000039818]",
+          "from": "noreply@google.com",
+          "date": "Sat, 27 Sep 2025 20:30:01 -0700",
+          "seen": true,
+          "message_id": "<08p11g0000000001ohbu8q000488bsw6omjgchm6co30c1g6csjgc9o@mail.gmail.com>"
+        },
+        "518": {
+          "uid": 518,
+          "subject": "50% OFF LASTPASS PLANS—Black Friday starts now ‼️",
+          "from": "LastPass <replies@m.lastpass.com>",
+          "date": "Fri, 28 Nov 2025 10:32:01 -0600 (CST)",
+          "seen": true,
+          "message_id": "<1552699648.418236483.1764347521132@abmktmail-batch1m.marketo.org>"
+        },
+        "96": {
+          "uid": 96,
+          "subject": "[Slack] Entegrasources updates for the week of August 18th, 2024",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 26 Aug 2024 05:08:14 +0000",
+          "seen": true,
+          "message_id": "<010101918d15ae97-e1adf318-c3d1-4f64-8fa7-5331178519de-000000@us-west-2.amazonses.com>"
+        },
+        "134": {
+          "uid": 134,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Tue, 1 Oct 2024 05:24:41 +0000",
+          "seen": false,
+          "message_id": "<010101924689aecb-ecb9f895-6693-42f3-948c-39a9ea44d1d2-000000@us-west-2.amazonses.com>"
+        },
+        "42": {
+          "uid": 42,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Fri, 17 May 2024 06:49:18 +0000",
+          "seen": true,
+          "message_id": "<0101018f854feccf-cdcd73a8-c91f-4dc8-a109-c971b45ddc25-000000@us-west-2.amazonses.com>"
+        },
+        "438": {
+          "uid": 438,
+          "subject": "[Alert] Certificate transparency monitoring for writemycdr.com",
+          "from": "\"Cloudflare\" <noreply@notify.cloudflare.com>",
+          "date": "Sat, 08 Nov 2025 02:06:34 +0000",
+          "seen": true,
+          "message_id": "<AE.E7.34935.AA5AE096@i-0db17b7e2d4c561cd.mta1vrest.sd.prd.sparkpost>"
+        },
+        "470": {
+          "uid": 470,
+          "subject": "Submition of CV",
+          "from": "Pawan Ojha <pawnaojha111@gmail.com>",
+          "date": "Tue, 25 Nov 2025 08:46:29 +0545",
+          "seen": true,
+          "message_id": "<CABsv+PrwHpPanfDZcws2hmCURO8eT9R-pGkWRZwdUHXj9gbFfA@mail.gmail.com>"
+        },
+        "128": {
+          "uid": 128,
+          "subject": "[Slack] Asmita Aryal mentioned you in #general",
+          "from": "Slack <notification@slack.com>",
+          "date": "Fri, 20 Sep 2024 03:49:40 +0000",
+          "seen": false,
+          "message_id": "<010001920d8cbcc9-3151e6a2-8eff-45f1-8406-e89a5e598747-000000@email.amazonses.com>"
+        },
+        "488": {
+          "uid": 488,
+          "subject": "Follow-UP",
+          "from": "Pawan Ojha <pawnaojha111@gmail.com>",
+          "date": "Wed, 26 Nov 2025 06:52:11 +0545",
+          "seen": true,
+          "message_id": "<CABsv+PrU-2GtKzBcpPu-3d+24HOkPM7myJvsj0A8rYf2nUuLrA@mail.gmail.com>"
+        },
+        "187": {
+          "uid": 187,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Tue, 24 Dec 2024 02:58:10 +0000",
+          "seen": false,
+          "message_id": "<01010193f699bba7-c240803b-9dde-49b5-8a86-2cf3bd82b0c7-000000@us-west-2.amazonses.com>"
+        },
+        "141": {
+          "uid": 141,
+          "subject": "[Slack] Entegrasources updates for the week of September 29th, 2024",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 7 Oct 2024 04:27:32 +0000",
+          "seen": false,
+          "message_id": "<01010192653b84fc-ac813c2e-5c05-4edf-823c-0eee161e89f8-000000@us-west-2.amazonses.com>"
+        },
+        "435": {
+          "uid": 435,
+          "subject": "[Alert] Certificate transparency monitoring for writemycdr.com",
+          "from": "\"Cloudflare\" <noreply@notify.cloudflare.com>",
+          "date": "Sat, 08 Nov 2025 01:27:40 +0000",
+          "seen": true,
+          "message_id": "<D3.38.58528.C8C9E096@i-06d7e4bab5062f12a.mta3vrest.sd.prd.sparkpost>"
+        },
+        "471": {
+          "uid": 471,
+          "subject": "submmit your college form",
+          "from": "Pawan Ojha <pawnaojha111@gmail.com>",
+          "date": "Tue, 25 Nov 2025 09:48:39 +0545",
+          "seen": true,
+          "message_id": "<CABsv+PpuKqcZM4D4=amsZo+MyXFLoe+6Y3-KTDqc8ROEK_OkhQ@mail.gmail.com>"
+        },
+        "295": {
+          "uid": 295,
+          "subject": "Ishwor Tamang sent you a message",
+          "from": "Slack <notification@slack.com>",
+          "date": "Fri, 6 Jun 2025 06:12:35 +0000",
+          "seen": true,
+          "message_id": "<0101019743deab62-dd03da7a-4ef7-4a9a-88ff-1184df197fab-000000@us-west-2.amazonses.com>"
+        },
+        "420": {
+          "uid": 420,
+          "subject": "Verify your email",
+          "from": "Link <notifications@link.com>",
+          "date": "Thu, 30 Oct 2025 05:17:54 +0000",
+          "seen": true,
+          "message_id": "<0101019a338d1264-b6ff49c9-f5b0-4fa8-b174-8ddaa8dc422f-000000@us-west-2.amazonses.com>"
+        },
+        "145": {
+          "uid": 145,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Thu, 17 Oct 2024 06:12:14 +0000",
+          "seen": false,
+          "message_id": "<01000192991af635-7260fc1e-cac9-47e0-914f-be45f4a560a5-000000@email.amazonses.com>"
+        },
+        "229": {
+          "uid": 229,
+          "subject": "[Slack] Entegrasources updates for the week of February 2nd, 2025",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 10 Feb 2025 04:49:41 +0000",
+          "seen": true,
+          "message_id": "<01000194ee3112e3-17bfc9b7-9b45-42d6-b965-8bc95e3cbe3a-000000@email.amazonses.com>"
+        },
+        "417": {
+          "uid": 417,
+          "subject": "[Slack] Entegrasources updates for the week of October 19th, 2025",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 27 Oct 2025 04:37:40 +0000",
+          "seen": true,
+          "message_id": "<0100019a23f527b2-5843170e-c6f7-4e03-950c-4064d8b5659b-000000@email.amazonses.com>"
+        },
+        "454": {
+          "uid": 454,
+          "subject": "Secure link to log in to Claude.ai |  2025-11-17 13:38:35",
+          "from": "Anthropic <no-reply-GwAjuRzocQ3CB-wCaAAwGg@mail.anthropic.com>",
+          "date": "Mon, 17 Nov 2025 07:53:35 +0000 (UTC)",
+          "seen": true,
+          "message_id": "<yT1oMsazT1e2-aKe-QrH9w@geopod-ismtpd-28>"
+        },
+        "436": {
+          "uid": 436,
+          "subject": "[Alert] Certificate transparency monitoring for writemycdr.com",
+          "from": "\"Cloudflare\" <noreply@notify.cloudflare.com>",
+          "date": "Sat, 08 Nov 2025 02:06:32 +0000",
+          "seen": true,
+          "message_id": "<B1.8C.30520.8A5AE096@i-08b0974da4e878b7e.mta1vrest.sd.prd.sparkpost>"
+        },
+        "183": {
+          "uid": 183,
+          "subject": "[Slack] Entegrasources updates for the week of December 8th, 2024",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 16 Dec 2024 04:32:52 +0000",
+          "seen": false,
+          "message_id": "<01000193cdbd8daa-be782bce-35a0-4360-8db3-c8e70a635a0e-000000@email.amazonses.com>"
+        },
+        "445": {
+          "uid": 445,
+          "subject": "MEGA misses you.",
+          "from": "MEGA <noreply@mega.nz>",
+          "date": "Thu, 13 Nov 2025 20:07:34 +0000",
+          "seen": true,
+          "message_id": "<DyNsLAgdN0qkkQU5Ap6p9WfNDKJBN3pYVt5crXckk@mega800>"
+        },
+        "253": {
+          "uid": 253,
+          "subject": "Your trial of Slack’s Pro plan has ended",
+          "from": "Slack <no-reply@slack.com>",
+          "date": "Mon, 17 Mar 2025 09:21:16 +0000",
+          "seen": true,
+          "message_id": "<01000195a3684d13-817235cd-b921-4626-bed3-e651c6fdb972-000000@email.amazonses.com>"
+        },
+        "193": {
+          "uid": 193,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Tue, 31 Dec 2024 06:52:05 +0000",
+          "seen": false,
+          "message_id": "<010101941b7c682f-d51a6cb3-c2df-47fb-9f78-8b7efb85aa90-000000@us-west-2.amazonses.com>"
+        },
+        "216": {
+          "uid": 216,
+          "subject": "[Slack] Entegrasources updates for the week of January 19th, 2025",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 27 Jan 2025 04:54:48 +0000",
+          "seen": true,
+          "message_id": "<01000194a61cbc6c-946d0c9f-036b-431d-8209-d17165fcaabe-000000@email.amazonses.com>"
+        },
+        "419": {
+          "uid": 419,
+          "subject": "Secure link to log in to Claude.ai |  2025-10-30 10:57:19",
+          "from": "Anthropic <no-reply-YjNbMHWo_RBNkzmBXLFAJg@mail.anthropic.com>",
+          "date": "Thu, 30 Oct 2025 05:12:19 +0000 (UTC)",
+          "seen": true,
+          "message_id": "<sFWAOEZ8RPOVx4fbPRR-3w@geopod-ismtpd-25>"
+        },
+        "75": {
+          "uid": 75,
+          "subject": "[Slack] Entegrasources updates for the week of July 28th, 2024",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 5 Aug 2024 04:29:14 +0000",
+          "seen": true,
+          "message_id": "<0100019120cc6fd1-44466315-051c-4f4a-9946-d38f0afc1647-000000@email.amazonses.com>"
+        },
+        "294": {
+          "uid": 294,
+          "subject": "Ishwor Tamang sent you a message",
+          "from": "Slack <notification@slack.com>",
+          "date": "Wed, 4 Jun 2025 04:40:26 +0000",
+          "seen": true,
+          "message_id": "<01010197393d930b-22eb57b3-cafe-473d-82a8-8e60919d1c14-000000@us-west-2.amazonses.com>"
+        },
+        "78": {
+          "uid": 78,
+          "subject": "Slack confirmation code: F3O-EHS",
+          "from": "Slack <no-reply-LHZedHtPZvqyzRabSDxrEu2J@slack.com>",
+          "date": "Thu, 8 Aug 2024 06:17:26 +0000",
+          "seen": true,
+          "message_id": "<0101019130a2949f-810b9e85-3491-4729-98af-917e896b7675-000000@us-west-2.amazonses.com>"
+        },
+        "11": {
+          "uid": 11,
+          "subject": "See what you can do with Slack",
+          "from": "\"Slack\" <no-reply@email.slackhq.com>",
+          "date": "Sun, 21 Apr 2024 17:56:12 -0600",
+          "seen": true,
+          "message_id": "<6bb0d6c4-ae26-48fa-b39d-e5a6ce3ecfde@ind1s01mta681.xt.local>"
+        },
+        "242": {
+          "uid": 242,
+          "subject": "[Slack] Entegrasources updates for the week of February 23rd, 2025",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 3 Mar 2025 05:03:00 +0000",
+          "seen": true,
+          "message_id": "<010001955a62d35d-aa50701f-c5c0-456d-99c7-6386cab63921-000000@email.amazonses.com>"
+        },
+        "371": {
+          "uid": 371,
+          "subject": "Your favorite LastPass features—now for your team",
+          "from": "LastPass <replies@m.lastpass.com>",
+          "date": "Thu, 21 Aug 2025 10:46:36 -0500 (CDT)",
+          "seen": true,
+          "message_id": "<1432761487.604823780.1755791196373@abmktmail-batch1k.marketo.org>"
+        },
+        "243": {
+          "uid": 243,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Mon, 3 Mar 2025 06:12:35 +0000",
+          "seen": false,
+          "message_id": "<010001955aa28769-5d357e31-8834-4865-bc0b-076a53342da0-000000@email.amazonses.com>"
+        },
+        "89": {
+          "uid": 89,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Sun, 18 Aug 2024 03:50:18 +0000",
+          "seen": false,
+          "message_id": "<01010191639b77c2-a48d7aa3-1595-4073-9b0c-273961d8c25a-000000@us-west-2.amazonses.com>"
+        },
+        "350": {
+          "uid": 350,
+          "subject": "Your n8n trial ends soon (it’s been fun, right?)",
+          "from": "n8n.io <hello@info.n8n.io>",
+          "date": "Tue, 22 Jul 2025 01:10:32 +0000",
+          "seen": true,
+          "message_id": "<20250722011032.7b4fe6cfdbdd8294@cio56699.info.n8n.io>"
+        },
+        "127": {
+          "uid": 127,
+          "subject": "[Slack] Asmita Aryal mentioned you in #general",
+          "from": "Slack <notification@slack.com>",
+          "date": "Thu, 19 Sep 2024 08:03:56 +0000",
+          "seen": false,
+          "message_id": "<01010192094f2ab7-53d178f7-18a1-404e-8cf3-e2f7942058cb-000000@us-west-2.amazonses.com>"
+        },
+        "496": {
+          "uid": 496,
+          "subject": "Re: SE",
+          "from": "Pawan Ojha <pawnaojha111@gmail.com>",
+          "date": "Wed, 26 Nov 2025 13:48:51 +0545",
+          "seen": true,
+          "message_id": "<CABsv+Pr9G4Y_RkEiEkJH4DPfG=Bc98q3fenLC+8bMztjKomK-w@mail.gmail.com>"
+        },
+        "165": {
+          "uid": 165,
+          "subject": "[Slack] Entegrasources updates for the week of November 10th, 2024",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 18 Nov 2024 05:08:17 +0000",
+          "seen": true,
+          "message_id": "<010001933dabedc7-75e4c65f-d50e-4da5-9b29-e2ad34418f4c-000000@email.amazonses.com>"
+        },
+        "174": {
+          "uid": 174,
+          "subject": "[Slack] Entegrasources updates for the week of November 24th, 2024",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 2 Dec 2024 04:43:56 +0000",
+          "seen": false,
+          "message_id": "<0100019385aea78d-326ebdc2-82ab-4b2d-a7a7-25cd033c6df7-000000@email.amazonses.com>"
+        },
+        "390": {
+          "uid": 390,
+          "subject": "Fw: ",
+          "from": "Puja Ojha <puja.ojha@treetophospital.com>",
+          "date": "Sun, 14 Sep 2025 12:22:56 +0000",
+          "seen": true,
+          "message_id": "<d1217b42030b4ec4b793b61e070cd6d0@treetophospital.com>"
+        },
+        "382": {
+          "uid": 382,
+          "subject": "[Slack] Entegrasources updates for the week of August 31st, 2025",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 8 Sep 2025 04:28:41 +0000",
+          "seen": true,
+          "message_id": "<01010199279550f5-846003b6-1b0d-4ec4-aa5f-a68fc05d1787-000000@us-west-2.amazonses.com>"
+        },
+        "400": {
+          "uid": 400,
+          "subject": "Re: [6-8263000039818]",
+          "from": "noreply@google.com",
+          "date": "Sun, 28 Sep 2025 08:30:45 -0700",
+          "seen": true,
+          "message_id": "<08p11g0000000004o2kmdq000uhrssy6omjgchm6co30c1g6csjgc9o@mail.gmail.com>"
+        },
+        "429": {
+          "uid": 429,
+          "subject": "Welcome to Cursor!",
+          "from": "Cursor <hi@cursor.com>",
+          "date": "Wed, 05 Nov 2025 01:31:14 +0000",
+          "seen": true,
+          "message_id": "<beb9abab-7bf5-4b0b-8602-3eacba97b969@mtasv.net>"
+        },
+        "401": {
+          "uid": 401,
+          "subject": "[Slack] Entegrasources updates for the week of September 21st, 2025",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 29 Sep 2025 04:53:04 +0000",
+          "seen": true,
+          "message_id": "<0101019993d131bb-2a181f83-0f69-4d78-a12b-242724a11121-000000@us-west-2.amazonses.com>"
+        },
+        "135": {
+          "uid": 135,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Tue, 1 Oct 2024 05:39:44 +0000",
+          "seen": false,
+          "message_id": "<01000192469776cc-2265fe0c-459d-4b84-81c9-7dc4cb6ae241-000000@email.amazonses.com>"
+        },
+        "456": {
+          "uid": 456,
+          "subject": "Secure link to log in to Claude.ai |  2025-11-17 18:11:46",
+          "from": "Anthropic <no-reply-cnEfZ-Q5lRWfSUpezmU1KQ@mail.anthropic.com>",
+          "date": "Mon, 17 Nov 2025 12:26:46 +0000 (UTC)",
+          "seen": true,
+          "message_id": "<GrIrYIzJSPm1OsDV_yojOw@geopod-ismtpd-4>"
+        },
+        "7": {
+          "uid": 7,
+          "subject": "Slack confirmation code: EWV-JQC",
+          "from": "Slack <no-reply-0LOVfZbnWLtiI2rdmLyAgfed@slack.com>",
+          "date": "Fri, 19 Apr 2024 06:28:35 +0000",
+          "seen": true,
+          "message_id": "<0100018ef50ae2ef-5e80a4b2-57d2-4cdd-a81b-ba0f0dd43db1-000000@email.amazonses.com>"
+        },
+        "211": {
+          "uid": 211,
+          "subject": "Pawan, welcome to your trial of n8n",
+          "from": "n8n.io <hello@info.n8n.io>",
+          "date": "Mon, 20 Jan 2025 03:15:36 +0000",
+          "seen": false,
+          "message_id": "<20250120031536.558654c07f863fe1@cio56699.info.n8n.io>"
+        },
+        "281": {
+          "uid": 281,
+          "subject": "[Slack] Entegrasources updates for the week of May 4th, 2025",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 12 May 2025 05:07:51 +0000",
+          "seen": true,
+          "message_id": "<01000196c2e46923-41558fe0-0254-4ce5-b50b-f1683178448c-000000@email.amazonses.com>"
+        },
+        "356": {
+          "uid": 356,
+          "subject": "[Slack] Entegrasources updates for the week of July 20th, 2025",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 28 Jul 2025 05:09:14 +0000",
+          "seen": true,
+          "message_id": "<010101984f6f58bc-36ab8b9b-4c84-4a55-8bbb-de2b341fcddc-000000@us-west-2.amazonses.com>"
+        },
+        "40": {
+          "uid": 40,
+          "subject": "[Slack] New messages from Slackbot and Asmita Aryal in Entegrasources",
+          "from": "Slack <notification@slack.com>",
+          "date": "Mon, 13 May 2024 06:27:18 +0000",
+          "seen": true,
+          "message_id": "<0101018f70a2559c-91113426-8822-441c-8c89-8e5dcbd1c7f4-000000@us-west-2.amazonses.com>"
+        },
+        "428": {
+          "uid": 428,
+          "subject": "Welcome to Cursor!",
+          "from": "Cursor Team <hi@mail.cursor.com>",
+          "date": "Wed, 05 Nov 2025 01:03:51 +0000",
+          "seen": true,
+          "message_id": "<45fea560-8f05-49d8-8bdd-bf0d3997a525@mtasv.net>"
+        },
+        "487": {
+          "uid": 487,
+          "subject": "[Alert] Certificate transparency monitoring for writemycdr.com",
+          "from": "\"Cloudflare\" <noreply@notify.cloudflare.com>",
+          "date": "Wed, 26 Nov 2025 00:41:25 +0000",
+          "seen": true,
+          "message_id": "<34.9B.26383.5BC46296@i-021e9ca8d22508e84.mta1vrest.sd.prd.sparkpost>"
+        },
+        "460": {
+          "uid": 460,
+          "subject": "Report domain: cclhub.com.au Submitter: google.com Report-ID: 1933888671164255289",
+          "from": "noreply-dmarc-support@google.com",
+          "date": "Sat, 22 Nov 2025 15:59:59 -0800",
+          "seen": true,
+          "message_id": "<1933888671164255289@google.com>"
+        },
+        "45": {
+          "uid": 45,
+          "subject": "[Slack] New messages from Sandhya Gautam and Rojaleen Nepal in Team Perth",
+          "from": "Slack <notification@slack.com>",
+          "date": "Fri, 17 May 2024 09:32:36 +0000",
+          "seen": true,
+          "message_id": "<0101018f85e56bcd-b7f5b87f-8118-49a5-a4ca-0898cb013e79-000000@us-west-2.amazonses.com>"
+        },
+        "359": {
+          "uid": 359,
+          "subject": "Slack confirmation code: 6JO-U9I",
+          "from": "Slack <no-reply-FKuBvthVkBToWfack5QAAYW9@slack.com>",
+          "date": "Wed, 30 Jul 2025 04:14:51 +0000",
+          "seen": true,
+          "message_id": "<01000198598a497d-e65aec77-36c5-4fe6-a8e5-b03daaf40b58-000000@email.amazonses.com>"
+        },
+        "147": {
+          "uid": 147,
+          "subject": "Kusum Upreti just joined your workspace!",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Wed, 23 Oct 2024 04:43:10 +0000",
+          "seen": false,
+          "message_id": "<01000192b7af937f-1db6db1d-e7fb-4092-9d8d-48773d571e08-000000@email.amazonses.com>"
+        },
+        "477": {
+          "uid": 477,
+          "subject": "Re: Follow-Up on Our Recent Discussion",
+          "from": "Pawan Ojha <pawnaojha111@gmail.com>",
+          "date": "Tue, 25 Nov 2025 17:16:29 +0545",
+          "seen": true,
+          "message_id": "<CABsv+PritGdaj9dx00WgPYXSUJjGK3QmNbApfzby9JyKDDLz9A@mail.gmail.com>"
+        },
+        "392": {
+          "uid": 392,
+          "subject": "[Slack] Entegrasources updates for the week of September 7th, 2025",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 15 Sep 2025 05:11:55 +0000",
+          "seen": true,
+          "message_id": "<010001994bc96b79-56ffbb7d-f405-4f8c-9bfd-c17b37409d90-000000@email.amazonses.com>"
+        },
+        "248": {
+          "uid": 248,
+          "subject": "[Slack] Entegrasources updates for the week of March 2nd, 2025",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 10 Mar 2025 04:36:03 +0000",
+          "seen": true,
+          "message_id": "<010101957e56a91e-a75b423d-3d16-4b71-b230-d2e7ef6a244b-000000@us-west-2.amazonses.com>"
+        },
+        "196": {
+          "uid": 196,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Mon, 6 Jan 2025 09:24:07 +0000",
+          "seen": false,
+          "message_id": "<010001943aedbfb8-ed3e5cc0-e8f8-46ce-b49f-676514d332ed-000000@email.amazonses.com>"
+        },
+        "316": {
+          "uid": 316,
+          "subject": "Access LastPass on the go",
+          "from": "LastPass <replies@m.lastpass.com>",
+          "date": "Wed, 25 Jun 2025 08:50:49 -0500 (CDT)",
+          "seen": true,
+          "message_id": "<104969423.71086273.1750859449695@abmktmail-batch1m.marketo.org>"
+        },
+        "175": {
+          "uid": 175,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Tue, 3 Dec 2024 03:37:41 +0000",
+          "seen": false,
+          "message_id": "<010101938a985b9e-2da99111-691b-4473-a15e-42ea8aed849b-000000@us-west-2.amazonses.com>"
+        },
+        "99": {
+          "uid": 99,
+          "subject": "[Slack] Asmita Aryal mentioned you in #general",
+          "from": "Slack <notification@slack.com>",
+          "date": "Mon, 2 Sep 2024 02:18:32 +0000",
+          "seen": false,
+          "message_id": "<01010191b086d5fb-1f154960-9d58-4ec8-8b36-81b9e415dc79-000000@us-west-2.amazonses.com>"
+        },
+        "368": {
+          "uid": 368,
+          "subject": "It’s official: Passkeys are here",
+          "from": "LastPass <replies@m.lastpass.com>",
+          "date": "Wed, 13 Aug 2025 17:10:24 -0500 (CDT)",
+          "seen": true,
+          "message_id": "<1303133602.482415209.1755123024108@abmktmail-batch1k.marketo.org>"
+        },
+        "358": {
+          "uid": 358,
+          "subject": "Your account has been accessed from a new IP address",
+          "from": "\"Cloudflare\" <noreply@notify.cloudflare.com>",
+          "date": "Tue, 29 Jul 2025 08:26:38 +0000",
+          "seen": true,
+          "message_id": "<B0.9E.02334.EB588886@i-03c100fa6c83369fb.mta1vrest.sd.prd.sparkpost>"
+        },
+        "342": {
+          "uid": 342,
+          "subject": "Your account has been accessed from a new IP address",
+          "from": "\"Cloudflare\" <noreply@notify.cloudflare.com>",
+          "date": "Sun, 13 Jul 2025 02:24:22 +0000",
+          "seen": true,
+          "message_id": "<45.BD.61383.6D813786@i-0cf6f7431ecbe72fa.mta1vrest.sd.prd.sparkpost>"
+        },
+        "271": {
+          "uid": 271,
+          "subject": "[Slack] Entegrasources updates for the week of April 13th, 2025",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 21 Apr 2025 04:27:24 +0000",
+          "seen": true,
+          "message_id": "<010101965699d400-d5ae3ff3-b809-4943-b4f8-f032f7d80287-000000@us-west-2.amazonses.com>"
+        },
+        "13": {
+          "uid": 13,
+          "subject": "See what you can do with Slack",
+          "from": "\"Slack\" <no-reply@email.slackhq.com>",
+          "date": "Sun, 21 Apr 2024 17:56:40 -0600",
+          "seen": true,
+          "message_id": "<d90ee1e5-a0af-4bac-80d2-d688c153e738@ind1s01mta679.xt.local>"
+        },
+        "83": {
+          "uid": 83,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Wed, 14 Aug 2024 02:58:16 +0000",
+          "seen": false,
+          "message_id": "<010001914ed261d4-2daf3cfb-2e72-45c7-a838-ef771cdffc7a-000000@email.amazonses.com>"
+        },
+        "464": {
+          "uid": 464,
+          "subject": "Re: Hey",
+          "from": "Pawan Ojha <pawnaojha111@gmail.com>",
+          "date": "Mon, 24 Nov 2025 15:12:04 +0545",
+          "seen": true,
+          "message_id": "<CABsv+PpMm_SG78rkSC+g9ac1+HpWizWBACky-LLUW6YBZZ=dKA@mail.gmail.com>"
+        },
+        "384": {
+          "uid": 384,
+          "subject": "[Alert] Certificate transparency monitoring for writemycdr.com",
+          "from": "\"Cloudflare\" <noreply@notify.cloudflare.com>",
+          "date": "Tue, 09 Sep 2025 22:55:36 +0000",
+          "seen": true,
+          "message_id": "<2D.DB.28929.860B0C86@i-0827558d4089d5ed4.mta1vrest.sd.prd.sparkpost>"
+        },
+        "1": {
+          "uid": 1,
+          "subject": "[entegrasources.com.np] Client configuration settings for “pawan.ojha@entegrasources.com.np”.",
+          "from": "\"cPanel on entegrasources.com.np\" <cpanel@entegrasources.com.np>",
+          "date": "Fri, 19 Apr 2024 05:07:17 GMT",
+          "seen": true,
+          "message_id": "<1713503237.hN8HpJUuaD0Xz3j3@webhosting3002.is.cc>"
+        },
+        "351": {
+          "uid": 351,
+          "subject": "Updated terms of service",
+          "from": "LastPass <replies@m.lastpass.com>",
+          "date": "Wed, 23 Jul 2025 16:11:27 -0500 (CDT)",
+          "seen": true,
+          "message_id": "<128383550.168610885.1753305087821@abmktmail-batch1i.marketo.org>"
+        },
+        "205": {
+          "uid": 205,
+          "subject": "[Slack] Ishwor Tamang sent you a message",
+          "from": "Slack <notification@slack.com>",
+          "date": "Fri, 10 Jan 2025 06:04:23 +0000",
+          "seen": true,
+          "message_id": "<010001944ed053d8-b4cad710-df9f-4bf6-ae3c-99906338c9ac-000000@email.amazonses.com>"
+        },
+        "184": {
+          "uid": 184,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Thu, 19 Dec 2024 01:43:02 +0000",
+          "seen": false,
+          "message_id": "<01000193dc952831-22c8ddae-b1f4-4af7-8c14-bd155bdde4ac-000000@email.amazonses.com>"
+        },
+        "452": {
+          "uid": 452,
+          "subject": "Re: Hello, I attempted to make a payment for my NameSilo account, but t...",
+          "from": "Fin from NameSilo.com <operator@namesilocom.intercom-mail.com>",
+          "date": "Mon, 17 Nov 2025 02:35:36 +0000",
+          "seen": true,
+          "message_id": "<c760cab9-c147951f-1763346936-215471803512625-1278875@namesilocom.intercom-mail-300.com>"
+        },
+        "367": {
+          "uid": 367,
+          "subject": "[Slack] Entegrasources updates for the week of August 3rd, 2025",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 11 Aug 2025 05:10:51 +0000",
+          "seen": true,
+          "message_id": "<010101989789dd59-7bdd54a2-a418-441f-8e65-b91d511eab87-000000@us-west-2.amazonses.com>"
+        },
+        "52": {
+          "uid": 52,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Wed, 5 Jun 2024 09:08:30 +0000",
+          "seen": true,
+          "message_id": "<0101018fe7a831ef-30a4d0ec-3d2f-4d7b-9c99-ae88bb10c6b6-000000@us-west-2.amazonses.com>"
+        },
+        "411": {
+          "uid": 411,
+          "subject": "This is a test email sent to verify that the system is functioning correctly.",
+          "from": "rhea <rhea@cdrwritersaustralia.com>",
+          "date": "Tue, 14 Oct 2025 03:44:42 +0000",
+          "seen": true,
+          "message_id": "<KP3Q9YAGGRU4.BRZ4BXQW22M4@mailcore-6dd664cb4f-rnf5d>"
+        },
+        "138": {
+          "uid": 138,
+          "subject": "[Slack] New messages from Asmita Aryal and Rupendra in Entegrasources",
+          "from": "Slack <notification@slack.com>",
+          "date": "Fri, 4 Oct 2024 08:54:35 +0000",
+          "seen": false,
+          "message_id": "<0101019256bceff1-43e6e01c-7b8e-4893-b2ff-052690a65e4a-000000@us-west-2.amazonses.com>"
+        },
+        "234": {
+          "uid": 234,
+          "subject": "How to streamline your workflows with Local Blueprints",
+          "from": "Local <hello@localwp.com>",
+          "date": "Mon, 17 Feb 2025 09:02:10 -0600",
+          "seen": true,
+          "message_id": "<1739804528889.b4a676e9-831f-4486-a9da-740f906a6c68@bf58x.hubspotemail.net>"
+        },
+        "353": {
+          "uid": 353,
+          "subject": "LastPass Security Notification: Request to verify email",
+          "from": "LastPass <do-not-reply-support@lastpass.com>",
+          "date": "Thu, 24 Jul 2025 03:51:11 +0000 (UTC)",
+          "seen": true,
+          "message_id": "<7cc09c5945a1f6bf9861ba2e846e5f46@lastpass.com>"
+        },
+        "492": {
+          "uid": 492,
+          "subject": "FE",
+          "from": "Pawan Ojha <pawnaojha111@gmail.com>",
+          "date": "Wed, 26 Nov 2025 10:11:17 +0545",
+          "seen": true,
+          "message_id": "<CABsv+Pr6fPWcYfpLouq7N8F-AJ62D=uoPAh-E3dmGQGRYM85Fg@mail.gmail.com>"
+        },
+        "343": {
+          "uid": 343,
+          "subject": "Come back and save 30% on LastPass",
+          "from": "LastPass <replies@m.lastpass.com>",
+          "date": "Sun, 13 Jul 2025 09:01:50 -0500 (CDT)",
+          "seen": true,
+          "message_id": "<446341225.8073336.1752415310150@abmktmail-batch1g.marketo.org>"
+        },
+        "415": {
+          "uid": 415,
+          "subject": "Slack confirmation code: LHS-ANK",
+          "from": "Slack <no-reply-sXcwizuYgcJ65VnOSLySG8vZ@slack.com>",
+          "date": "Thu, 16 Oct 2025 03:49:23 +0000",
+          "seen": true,
+          "message_id": "<01010199eb23000d-05e32e3b-7b08-468d-b643-3c8e12e8e9d9-000000@us-west-2.amazonses.com>"
+        },
+        "494": {
+          "uid": 494,
+          "subject": "Re: SE-Report",
+          "from": "Pawan Ojha <pawnaojha111@gmail.com>",
+          "date": "Wed, 26 Nov 2025 10:48:53 +0545",
+          "seen": true,
+          "message_id": "<CABsv+Po0jMyVc8zhZeC0gq6rAdFMLmKiZqRQ3YBe_4_5iQnyQA@mail.gmail.com>"
+        },
+        "301": {
+          "uid": 301,
+          "subject": "Confirm your email address on Slack",
+          "from": "Slack <no-reply-VNXRGtNLSJv9Evx5JJZFU7ov@slack.com>",
+          "date": "Mon, 9 Jun 2025 05:04:17 +0000",
+          "seen": true,
+          "message_id": "<0100019753133693-eaf7cb0f-2c79-4997-a833-cf10bee2fbee-000000@email.amazonses.com>"
+        },
+        "526": {
+          "uid": 526,
+          "subject": "SE- REPORT",
+          "from": "Pawan Ojha <pawnaojha111@gmail.com>",
+          "date": "Sun, 30 Nov 2025 14:16:22 +0545",
+          "seen": true,
+          "message_id": "<CABsv+PoNuMJEvd1hEX0PuXnzkmmLc_Xn635oHn+1_nYqkYjgsQ@mail.gmail.com>"
+        },
+        "33": {
+          "uid": 33,
+          "subject": "[Slack] Asmita Aryal mentioned you in #general",
+          "from": "Slack <notification@slack.com>",
+          "date": "Wed, 8 May 2024 04:06:46 +0000",
+          "seen": true,
+          "message_id": "<0100018f5661e3b7-10625ddb-1700-456f-92af-fdc9b0d9e379-000000@email.amazonses.com>"
+        },
+        "203": {
+          "uid": 203,
+          "subject": "[Slack] Ishwor Tamang sent you a message",
+          "from": "Slack <notification@slack.com>",
+          "date": "Wed, 8 Jan 2025 07:49:20 +0000",
+          "seen": true,
+          "message_id": "<0100019444e3b2fc-f6d85660-3f1b-4ba4-97ba-37ab0b0771ba-000000@email.amazonses.com>"
+        },
+        "373": {
+          "uid": 373,
+          "subject": "[Slack] Entegrasources updates for the week of August 17th, 2025",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 25 Aug 2025 04:32:39 +0000",
+          "seen": true,
+          "message_id": "<01010198df7fee25-7e1e71b9-b9b0-409b-9a70-9bc990042126-000000@us-west-2.amazonses.com>"
+        },
+        "188": {
+          "uid": 188,
+          "subject": "[Slack] New messages from Binod Khiuju and Asmita Aryal in Entegrasources",
+          "from": "Slack <notification@slack.com>",
+          "date": "Tue, 24 Dec 2024 08:52:51 +0000",
+          "seen": false,
+          "message_id": "<01000193f7de7443-1cbcdfc9-db63-4ed8-9d4f-e813a176813d-000000@email.amazonses.com>"
+        },
+        "299": {
+          "uid": 299,
+          "subject": "Confirm your email address on Slack",
+          "from": "Slack <no-reply-sCdNTkypxd8tSv1xp3p8KWyK@slack.com>",
+          "date": "Mon, 9 Jun 2025 04:56:34 +0000",
+          "seen": true,
+          "message_id": "<01010197530c256b-cfd7d5d3-72d2-4593-9c37-5c1705059c56-000000@us-west-2.amazonses.com>"
+        },
+        "318": {
+          "uid": 318,
+          "subject": "One week left of your trial",
+          "from": "LastPass <replies@m.lastpass.com>",
+          "date": "Sun, 29 Jun 2025 09:02:30 -0500 (CDT)",
+          "seen": true,
+          "message_id": "<164140523.127956103.1751205750774@abmktmail-batch1f.marketo.org>"
+        },
+        "206": {
+          "uid": 206,
+          "subject": "[Slack] Ishwor Tamang sent you a message",
+          "from": "Slack <notification@slack.com>",
+          "date": "Sun, 12 Jan 2025 02:37:11 +0000",
+          "seen": true,
+          "message_id": "<01000194585f59c0-472b42e5-12dc-45a4-8c3a-68185423822b-000000@email.amazonses.com>"
+        },
+        "69": {
+          "uid": 69,
+          "subject": "Test Mail",
+          "from": "sajina.khadka@entegrasources.com.np",
+          "date": "Tue, 09 Jul 2024 23:12:46 -0400",
+          "seen": true,
+          "message_id": "<eb3391ee5c8fe75195c25395b0a4a838@entegrasources.com.np>"
+        },
+        "304": {
+          "uid": 304,
+          "subject": "[Slack] Entegrasources updates for the week of June 1st, 2025",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 9 Jun 2025 05:11:31 +0000",
+          "seen": true,
+          "message_id": "<010001975319d5cb-0d0a0334-fbb6-4c1b-9837-c41ef71295c4-000000@email.amazonses.com>"
+        },
+        "154": {
+          "uid": 154,
+          "subject": "[Slack] New messages from Govinda Kumar Katwal and Asmita Aryal in Entegrasources",
+          "from": "Slack <notification@slack.com>",
+          "date": "Wed, 30 Oct 2024 01:50:50 +0000",
+          "seen": true,
+          "message_id": "<01000192db1e5417-099bd1ec-fc0c-4830-b06f-a56353f59f97-000000@email.amazonses.com>"
+        },
+        "340": {
+          "uid": 340,
+          "subject": "[Alert] Certificate transparency monitoring for writemycdr.com",
+          "from": "\"Cloudflare\" <noreply@notify.cloudflare.com>",
+          "date": "Sun, 13 Jul 2025 01:26:29 +0000",
+          "seen": true,
+          "message_id": "<0B.CA.16947.54B03786@i-0e50fed28e2f85a56.mta1vrest.sd.prd.sparkpost>"
+        },
+        "473": {
+          "uid": 473,
+          "subject": "Re: Request for CV Submission for Application",
+          "from": "Pawan Ojha <pawnaojha111@gmail.com>",
+          "date": "Tue, 25 Nov 2025 12:18:01 +0545",
+          "seen": true,
+          "message_id": "<CABsv+PoBgMJP1GmDTv7vz2_2MBBHt5CotQ=Ls5kn5y3MTm2WQw@mail.gmail.com>"
+        },
+        "387": {
+          "uid": 387,
+          "subject": "Test",
+          "from": "Jasmin Kaur <jasmin@cdrreportwriters.com>",
+          "date": "Fri, 12 Sep 2025 10:47:28 +0000",
+          "seen": true,
+          "message_id": "<2KCEY5QQ6RU4.21J25PE7YURM2@mailcore-5fffd68cb-8695s>"
+        },
+        "377": {
+          "uid": 377,
+          "subject": "[Slack] Entegrasources updates for the week of August 24th, 2025",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 1 Sep 2025 04:33:11 +0000",
+          "seen": true,
+          "message_id": "<01000199038cef11-f3ac78e5-68ea-4e60-bba6-9026cdb6719a-000000@email.amazonses.com>"
+        },
+        "474": {
+          "uid": 474,
+          "subject": "Re: Request for CV Submission for Application",
+          "from": "Pawan Ojha <pawnaojha111@gmail.com>",
+          "date": "Tue, 25 Nov 2025 13:19:44 +0545",
+          "seen": true,
+          "message_id": "<CABsv+Pp_eWWazpYdJL=49mqvL36+wdEKMvA3j=W=Z6Tsv0SsAg@mail.gmail.com>"
+        },
+        "224": {
+          "uid": 224,
+          "subject": "[Slack] Entegrasources updates for the week of January 26th, 2025",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 3 Feb 2025 05:02:16 +0000",
+          "seen": true,
+          "message_id": "<01010194ca30169c-b3cbb97e-b28d-4e3a-a2a7-35a94031bfa4-000000@us-west-2.amazonses.com>"
+        },
+        "245": {
+          "uid": 245,
+          "subject": "[Slack] Asmita Aryal mentioned you in #general",
+          "from": "Slack <notification@slack.com>",
+          "date": "Wed, 5 Mar 2025 08:06:23 +0000",
+          "seen": false,
+          "message_id": "<0101019565576d7e-3c94faab-f7e9-44df-a3e5-0a4975848177-000000@us-west-2.amazonses.com>"
+        },
+        "521": {
+          "uid": 521,
+          "subject": "SE",
+          "from": "Pawan Ojha <pawnaojha111@gmail.com>",
+          "date": "Sun, 30 Nov 2025 13:22:15 +0545",
+          "seen": true,
+          "message_id": "<CABsv+PrZ=CVxtv7hOD2rGkPJSQhM3bG0P_a4R=D=ROiS0ZbL3A@mail.gmail.com>"
+        },
+        "259": {
+          "uid": 259,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Fri, 28 Mar 2025 03:36:59 +0000",
+          "seen": false,
+          "message_id": "<01000195dad30c72-be45d00e-945e-4e8a-b8e0-89a9d96b3df5-000000@email.amazonses.com>"
+        },
+        "255": {
+          "uid": 255,
+          "subject": "Come back to Slack Pro with 50% off",
+          "from": "\"Slack\" <no-reply@email.slackhq.com>",
+          "date": "Fri, 21 Mar 2025 11:06:05 -0600",
+          "seen": true,
+          "message_id": "<268ebbb3-e312-480c-89ee-04f6b455f393@ind1s01mta1234.xt.local>"
+        },
+        "345": {
+          "uid": 345,
+          "subject": "[Slack] Entegrasources updates for the week of July 6th, 2025",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 14 Jul 2025 05:13:40 +0000",
+          "seen": true,
+          "message_id": "<01010198075a606a-defeaf2a-d352-4e8e-a298-900c8165048f-000000@us-west-2.amazonses.com>"
+        },
+        "35": {
+          "uid": 35,
+          "subject": "Re: Hi Pawan Ojha! Looking to Improve Collaboration and Productivity with Slack for",
+          "from": "Widharma Ang <wang@salesforce.com>",
+          "date": "Fri, 10 May 2024 11:09:10 +0000",
+          "seen": true,
+          "message_id": "<CAB5ZvKGE3569ZG4CYt+JT+=ALe7xj+H2Y3wgqRHdgad0sLxE0g@mail.gmail.com>"
+        },
+        "437": {
+          "uid": 437,
+          "subject": "[Alert] Certificate transparency monitoring for writemycdr.com",
+          "from": "\"Cloudflare\" <noreply@notify.cloudflare.com>",
+          "date": "Sat, 08 Nov 2025 02:06:34 +0000",
+          "seen": true,
+          "message_id": "<23.BE.49065.AA5AE096@i-0881c8ce7686e5f33.mta1vrest.sd.prd.sparkpost>"
+        },
+        "525": {
+          "uid": 525,
+          "subject": "SE-Report",
+          "from": "Pawan Ojha <pawnaojha111@gmail.com>",
+          "date": "Sun, 30 Nov 2025 14:12:46 +0545",
+          "seen": true,
+          "message_id": "<CABsv+Pod6OSfDQ4XS76AATjgLC92_egmkS_pGLOgwH+RgOR+XQ@mail.gmail.com>"
+        },
+        "321": {
+          "uid": 321,
+          "subject": "TEST",
+          "from": "ta@entegrasources.com.np",
+          "date": "Tue, 01 Jul 2025 21:27:48 -0400",
+          "seen": true,
+          "message_id": "<830a54edf59e689d4cac7c6d37c1d954@entegrasources.com.np>"
+        },
+        "493": {
+          "uid": 493,
+          "subject": "SE",
+          "from": "Pawan Ojha <pawnaojha111@gmail.com>",
+          "date": "Wed, 26 Nov 2025 10:36:07 +0545",
+          "seen": true,
+          "message_id": "<CABsv+PpdgR5DS2jm3UUWQS55z=kFgVhts8C9RBcTN8gjs46E1Q@mail.gmail.com>"
+        },
+        "143": {
+          "uid": 143,
+          "subject": "[Slack] New messages from Shreejan Manandhar and Govinda Kumar Katwal in Entegrasources",
+          "from": "Slack <notification@slack.com>",
+          "date": "Wed, 9 Oct 2024 05:37:30 +0000",
+          "seen": false,
+          "message_id": "<010001926fc84b81-47d5e5ca-3b5b-4b83-b1bf-348bb691b66e-000000@email.amazonses.com>"
+        },
+        "467": {
+          "uid": 467,
+          "subject": "Unlock BIG savings: get up to 50% off plans!",
+          "from": "LastPass <replies@m.lastpass.com>",
+          "date": "Mon, 24 Nov 2025 12:48:14 -0600 (CST)",
+          "seen": true,
+          "message_id": "<34194125.352637678.1764010094070@abmktmail-batch1l.marketo.org>"
+        },
+        "44": {
+          "uid": 44,
+          "subject": "Rojaleen Nepal just joined your workspace!",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Fri, 17 May 2024 09:08:20 +0000",
+          "seen": true,
+          "message_id": "<0101018f85cf3567-43d3f2e3-e1a3-4420-8644-318d46113219-000000@us-west-2.amazonses.com>"
+        },
+        "139": {
+          "uid": 139,
+          "subject": "[Slack] New messages from Rupendra and Asmita Aryal in Entegrasources",
+          "from": "Slack <notification@slack.com>",
+          "date": "Sun, 6 Oct 2024 02:48:18 +0000",
+          "seen": false,
+          "message_id": "<010101925fba4f73-b2d11b1c-1747-4c22-b715-f4e944d17d8a-000000@us-west-2.amazonses.com>"
+        },
+        "150": {
+          "uid": 150,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Fri, 25 Oct 2024 03:27:45 +0000",
+          "seen": false,
+          "message_id": "<01000192c1b74269-68f2f9d1-adfe-47a9-9c5a-f18b035b6820-000000@email.amazonses.com>"
+        },
+        "190": {
+          "uid": 190,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Thu, 26 Dec 2024 08:07:37 +0000",
+          "seen": false,
+          "message_id": "<010101940201c15a-93db34dc-c952-448e-9846-bf90b4d8a9c0-000000@us-west-2.amazonses.com>"
+        },
+        "90": {
+          "uid": 90,
+          "subject": "[Slack] Entegrasources updates for the week of August 11th, 2024",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 19 Aug 2024 05:10:56 +0000",
+          "seen": true,
+          "message_id": "<01010191690ba6cc-2c6973ba-93b2-4476-8d02-0ab419f04415-000000@us-west-2.amazonses.com>"
+        },
+        "486": {
+          "uid": 486,
+          "subject": "[Alert] Certificate transparency monitoring for writemycdr.com",
+          "from": "\"Cloudflare\" <noreply@notify.cloudflare.com>",
+          "date": "Tue, 25 Nov 2025 19:28:15 +0000",
+          "seen": true,
+          "message_id": "<CE.DC.33473.F4306296@i-0c66f77c27b228b86.mta1vrest.sd.prd.sparkpost>"
+        },
+        "365": {
+          "uid": 365,
+          "subject": "You're on a roll! What to add to your vault next",
+          "from": "LastPass <replies@m.lastpass.com>",
+          "date": "Mon, 4 Aug 2025 09:03:15 -0500 (CDT)",
+          "seen": true,
+          "message_id": "<1867732614.324227235.1754316195654@abmktmail-batch1i.marketo.org>"
+        },
+        "222": {
+          "uid": 222,
+          "subject": "[Slack] Asmita Aryal mentioned you in #general",
+          "from": "Slack <notification@slack.com>",
+          "date": "Mon, 3 Feb 2025 03:05:09 +0000",
+          "seen": true,
+          "message_id": "<01010194c9c4dd54-3e71df23-cb9f-4c97-ad8a-3c9353c147ce-000000@us-west-2.amazonses.com>"
+        },
+        "161": {
+          "uid": 161,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Sun, 10 Nov 2024 04:04:51 +0000",
+          "seen": false,
+          "message_id": "<01010193143efa08-c4e8af60-630b-4f0f-9e99-c1f334430ac2-000000@us-west-2.amazonses.com>"
+        },
+        "80": {
+          "uid": 80,
+          "subject": "[Slack] Asmita Aryal mentioned you in #general",
+          "from": "Slack <notification@slack.com>",
+          "date": "Mon, 12 Aug 2024 03:56:54 +0000",
+          "seen": false,
+          "message_id": "<0101019144bb58e4-227ed51b-4e35-45e3-93fd-e48dc933404b-000000@us-west-2.amazonses.com>"
+        },
+        "103": {
+          "uid": 103,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Thu, 5 Sep 2024 02:10:23 +0000",
+          "seen": false,
+          "message_id": "<01000191bff275d3-eef47b39-67b9-40fd-91c2-d45b651c4ba1-000000@email.amazonses.com>"
+        },
+        "366": {
+          "uid": 366,
+          "subject": "Someone added you as their recovery email",
+          "from": "Google <no-reply@accounts.google.com>",
+          "date": "Sun, 10 Aug 2025 02:11:04 GMT",
+          "seen": true,
+          "message_id": "<5UAUHhWdPgeHMfyF35vrgQ@notifications.google.com>"
+        },
+        "309": {
+          "uid": 309,
+          "subject": "[Slack] Entegrasources updates for the week of June 8th, 2025",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 16 Jun 2025 04:23:56 +0000",
+          "seen": true,
+          "message_id": "<0100019776faca82-ec5081c5-99df-4c40-ba6c-9433ad4f117c-000000@email.amazonses.com>"
+        },
+        "126": {
+          "uid": 126,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Thu, 19 Sep 2024 04:08:17 +0000",
+          "seen": false,
+          "message_id": "<0101019208776ee7-475d3256-b151-44b2-9d68-9ea95049335b-000000@us-west-2.amazonses.com>"
+        },
+        "48": {
+          "uid": 48,
+          "subject": "[Slack] Entegrasources updates for the week of May 19th, 2024",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 27 May 2024 04:28:17 +0000",
+          "seen": true,
+          "message_id": "<0101018fb84e67f5-919303b1-ed46-48ae-aff4-89c9f6cb089f-000000@us-west-2.amazonses.com>"
+        },
+        "65": {
+          "uid": 65,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Wed, 26 Jun 2024 09:25:23 +0000",
+          "seen": true,
+          "message_id": "<0100019053dd3054-dea306ad-ecf8-4f93-88d7-d3cb9dca8ab3-000000@email.amazonses.com>"
+        },
+        "361": {
+          "uid": 361,
+          "subject": "[Alert] Certificate transparency monitoring for writemycdr.com",
+          "from": "\"Cloudflare\" <noreply@notify.cloudflare.com>",
+          "date": "Wed, 30 Jul 2025 20:37:59 +0000",
+          "seen": true,
+          "message_id": "<35.89.20471.7A28A886@i-017a297e5f66cd3f6.mta1vrest.sd.prd.sparkpost>"
+        },
+        "17": {
+          "uid": 17,
+          "subject": "How to start a conversation in Slack",
+          "from": "\"Slack\" <no-reply@email.slackhq.com>",
+          "date": "Mon, 22 Apr 2024 17:33:01 -0600",
+          "seen": true,
+          "message_id": "<28007bef-aaa4-46ec-a177-5a9fd4d422cc@ind1s01mta943.xt.local>"
+        },
+        "198": {
+          "uid": 198,
+          "subject": "[Slack] Ishwor Tamang sent you a message",
+          "from": "Slack <notification@slack.com>",
+          "date": "Tue, 7 Jan 2025 09:56:04 +0000",
+          "seen": true,
+          "message_id": "<0100019440315da7-587845f3-16b2-4f67-8e2f-8be4711a596a-000000@email.amazonses.com>"
+        },
+        "459": {
+          "uid": 459,
+          "subject": "Report domain: cclhub.com.au Submitter: google.com Report-ID: 14622058585791094483",
+          "from": "noreply-dmarc-support@google.com",
+          "date": "Fri, 21 Nov 2025 15:59:59 -0800",
+          "seen": true,
+          "message_id": "<14622058585791094483@google.com>"
+        },
+        "120": {
+          "uid": 120,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Tue, 17 Sep 2024 02:57:58 +0000",
+          "seen": false,
+          "message_id": "<01010191fdea54cd-47ce63a0-cf59-439e-821d-ad26c5bb7cdf-000000@us-west-2.amazonses.com>"
+        },
+        "170": {
+          "uid": 170,
+          "subject": "Test mail",
+          "from": "Rojina Suwal <rojina.suwal123@entegrasources.com.np>",
+          "date": "Sun, 24 Nov 2024 08:22:31 +0545",
+          "seen": true,
+          "message_id": "<a3085ead-717b-45f1-acd5-b66fe51113c9@entegrasources.com.np>"
+        },
+        "36": {
+          "uid": 36,
+          "subject": "[Slack] Asmita Aryal mentioned you in #general",
+          "from": "Slack <notification@slack.com>",
+          "date": "Sun, 12 May 2024 08:25:45 +0000",
+          "seen": true,
+          "message_id": "<0100018f6be86ce6-8e239b21-f70f-469f-8668-8af1a9736880-000000@email.amazonses.com>"
+        },
+        "189": {
+          "uid": 189,
+          "subject": "Riya Mainali just joined your workspace!",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Thu, 26 Dec 2024 04:10:32 +0000",
+          "seen": false,
+          "message_id": "<010001940128b599-57f2e3a3-399b-4bc1-9be8-5ee6fe735a05-000000@email.amazonses.com>"
+        },
+        "225": {
+          "uid": 225,
+          "subject": "Namuna Chaunrel just joined your workspace!",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Tue, 4 Feb 2025 05:28:29 +0000",
+          "seen": true,
+          "message_id": "<01010194cf6e71df-59257666-2f0c-4359-8051-3ee2b22f67f4-000000@us-west-2.amazonses.com>"
+        },
+        "51": {
+          "uid": 51,
+          "subject": "[Slack] Asmita Aryal mentioned you in #general",
+          "from": "Slack <notification@slack.com>",
+          "date": "Tue, 4 Jun 2024 05:26:28 +0000",
+          "seen": true,
+          "message_id": "<0101018fe1b68da9-f80071d3-6e83-4f8a-b98e-bd652a4280e7-000000@us-west-2.amazonses.com>"
+        },
+        "413": {
+          "uid": 413,
+          "subject": "MEGA misses you.",
+          "from": "MEGA <noreply@mega.nz>",
+          "date": "Tue, 14 Oct 2025 15:05:21 +0000",
+          "seen": true,
+          "message_id": "<K5PnE1ZHKPMW0jk4611NWVcMw1n2IPbfnxtE4lWaA@mega800>"
+        },
+        "391": {
+          "uid": 391,
+          "subject": "Fw: ",
+          "from": "Puja Ojha <puja.ojha@treetophospital.com>",
+          "date": "Sun, 14 Sep 2025 12:22:36 +0000",
+          "seen": true,
+          "message_id": "<d152e23afb0645e99ba5bdfd56c332b6@treetophospital.com>"
+        },
+        "133": {
+          "uid": 133,
+          "subject": "[Slack] Asmita Aryal mentioned you in #general",
+          "from": "Slack <notification@slack.com>",
+          "date": "Mon, 30 Sep 2024 06:18:28 +0000",
+          "seen": false,
+          "message_id": "<010101924194912c-f073e848-10ec-4f48-9566-658ba159d774-000000@us-west-2.amazonses.com>"
+        },
+        "267": {
+          "uid": 267,
+          "subject": "New messages from Slackbot and Ishwor Tamang in Entegrasources",
+          "from": "Slack <notification@slack.com>",
+          "date": "Fri, 18 Apr 2025 05:06:28 +0000",
+          "seen": true,
+          "message_id": "<01010196474a86a5-df5d66fb-4314-4619-a646-6641033010a5-000000@us-west-2.amazonses.com>"
+        },
+        "274": {
+          "uid": 274,
+          "subject": "Ishwor Tamang sent you a message",
+          "from": "Slack <notification@slack.com>",
+          "date": "Thu, 24 Apr 2025 04:55:39 +0000",
+          "seen": true,
+          "message_id": "<010001966626c56f-333db9f9-915c-47a6-8f53-5c3f59f9dd23-000000@email.amazonses.com>"
+        },
+        "249": {
+          "uid": 249,
+          "subject": "Headless 101 for WordPress developers",
+          "from": "Local <hello@localwp.com>",
+          "date": "Mon, 10 Mar 2025 09:01:13 -0500",
+          "seen": true,
+          "message_id": "<1741615272485.34a41b97-7d58-41a5-a534-0fe602d52319@bf58x.hubspotemail.net>"
+        },
+        "95": {
+          "uid": 95,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Fri, 23 Aug 2024 05:36:44 +0000",
+          "seen": false,
+          "message_id": "<010001917dbcb538-4cde4e76-d7bb-4448-86ce-2693c3926f4b-000000@email.amazonses.com>"
+        },
+        "163": {
+          "uid": 163,
+          "subject": "[Slack] Entegrasources updates for the week of November 3rd, 2024",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 11 Nov 2024 04:55:26 +0000",
+          "seen": true,
+          "message_id": "<010001931993a3f2-d9962abe-4da9-41d6-ad6e-d6cfb8df61ab-000000@email.amazonses.com>"
+        },
+        "449": {
+          "uid": 449,
+          "subject": "Re: Hello, I attempted to make a payment for my NameSilo account, but t...",
+          "from": "Ijonk from NameSilo.com <ijonk@namesilocom.intercom-mail.com>",
+          "date": "Mon, 17 Nov 2025 01:59:15 +0000",
+          "seen": true,
+          "message_id": "<c832b07b-53511066-1763344755-215471803512625-1278875@namesilocom.intercom-mail-300.com>"
+        },
+        "448": {
+          "uid": 448,
+          "subject": "[Alert] Certificate transparency monitoring for writemycdr.com",
+          "from": "\"Cloudflare\" <noreply@notify.cloudflare.com>",
+          "date": "Sat, 15 Nov 2025 16:46:04 +0000",
+          "seen": true,
+          "message_id": "<C0.6B.20210.C4EA8196@i-0d03cca353c2e4b50.mta1vrest.sd.prd.sparkpost>"
+        },
+        "330": {
+          "uid": 330,
+          "subject": "Welcome to n8n!",
+          "from": "n8n.io <hello@info.n8n.io>",
+          "date": "Thu, 10 Jul 2025 01:11:05 +0000",
+          "seen": true,
+          "message_id": "<20250710011105.1a635e0c0c5a3509@cio56699.info.n8n.io>"
+        },
+        "116": {
+          "uid": 116,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Fri, 13 Sep 2024 07:04:21 +0000",
+          "seen": false,
+          "message_id": "<01000191ea3278ba-6176d193-1ee9-4139-85d5-eb6b57212dd7-000000@email.amazonses.com>"
+        },
+        "74": {
+          "uid": 74,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Fri, 2 Aug 2024 03:56:49 +0000",
+          "seen": false,
+          "message_id": "<01010191113bae06-cccb52f2-b476-4e7c-8671-f6690d4f3e5a-000000@us-west-2.amazonses.com>"
+        },
+        "168": {
+          "uid": 168,
+          "subject": "Manage projects better with Slack",
+          "from": "\"Slack\" <no-reply@email.slackhq.com>",
+          "date": "Thu, 21 Nov 2024 19:09:17 -0600",
+          "seen": true,
+          "message_id": "<e1c3cad9-78e8-4d66-9ebe-fb2acc28f92b@ind1s01mta1233.xt.local>"
+        },
+        "41": {
+          "uid": 41,
+          "subject": "hemant Regmi just joined your workspace!",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Fri, 17 May 2024 04:06:08 +0000",
+          "seen": true,
+          "message_id": "<0100018f84ba894b-b50c3e54-1267-4721-acc1-5527e55c2b74-000000@email.amazonses.com>"
+        },
+        "179": {
+          "uid": 179,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Sun, 8 Dec 2024 02:42:32 +0000",
+          "seen": false,
+          "message_id": "<01010193a425ab75-85cd5e06-0ef3-41c8-92b5-6454890332f1-000000@us-west-2.amazonses.com>"
+        },
+        "462": {
+          "uid": 462,
+          "subject": "[Slack] Entegrasources updates for the week of November 16th, 2025",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 24 Nov 2025 04:35:39 +0000",
+          "seen": true,
+          "message_id": "<0100019ab4255fcc-92e22b62-820f-4703-9029-242e8086dc12-000000@email.amazonses.com>"
+        },
+        "446": {
+          "uid": 446,
+          "subject": "Secure link to log in to Claude.ai |  2025-11-14 11:13:06",
+          "from": "Anthropic <no-reply-BFW-g_C0k3rVUgo8yb81sA@mail.anthropic.com>",
+          "date": "Fri, 14 Nov 2025 05:28:06 +0000 (UTC)",
+          "seen": true,
+          "message_id": "<rD-y5xC6S0CGVlgCrq6ZNw@geopod-ismtpd-20>"
+        },
+        "291": {
+          "uid": 291,
+          "subject": "Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Tue, 27 May 2025 08:42:30 +0000",
+          "seen": true,
+          "message_id": "<0100019710e85416-7b19e349-ead8-4bef-8728-3c674a8d9cfc-000000@email.amazonses.com>"
+        },
+        "313": {
+          "uid": 313,
+          "subject": "[Slack] Entegrasources updates for the week of June 15th, 2025",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 23 Jun 2025 04:49:24 +0000",
+          "seen": true,
+          "message_id": "<010101979b1e9f0e-e1bf6630-3d4a-4973-8aa9-e693b0ff26de-000000@us-west-2.amazonses.com>"
+        },
+        "118": {
+          "uid": 118,
+          "subject": "Ameesha Gurung just joined your workspace!",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 16 Sep 2024 02:02:30 +0000",
+          "seen": true,
+          "message_id": "<01010191f8913126-7aff21d9-7d74-4d38-b84d-663197f67b45-000000@us-west-2.amazonses.com>"
+        },
+        "338": {
+          "uid": 338,
+          "subject": "[Alert] Certificate transparency monitoring for writemycdr.com",
+          "from": "\"Cloudflare\" <noreply@notify.cloudflare.com>",
+          "date": "Sat, 12 Jul 2025 20:02:56 +0000",
+          "seen": true,
+          "message_id": "<C7.BC.36990.07FB2786@i-023220bd6c5741581.mta1vrest.sd.prd.sparkpost>"
+        },
+        "228": {
+          "uid": 228,
+          "subject": "Workspace removed. Upgrade now to save your data",
+          "from": "n8n.io <hello@info.n8n.io>",
+          "date": "Thu, 06 Feb 2025 03:20:10 +0000",
+          "seen": true,
+          "message_id": "<20250206032010.c4ab1f6230617c70@cio56699.info.n8n.io>"
+        },
+        "10": {
+          "uid": 10,
+          "subject": "Confirm your email address on Slack",
+          "from": "Slack <no-reply-iG72zL8axEnQ8KxaCiZT0c2T@slack.com>",
+          "date": "Sun, 21 Apr 2024 01:30:54 +0000",
+          "seen": true,
+          "message_id": "<0101018efe471336-b712c872-c240-4f28-97f1-1d3287bf70a0-000000@us-west-2.amazonses.com>"
+        },
+        "364": {
+          "uid": 364,
+          "subject": "[Slack] Entegrasources updates for the week of July 27th, 2025",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 4 Aug 2025 04:59:43 +0000",
+          "seen": true,
+          "message_id": "<0100019873732983-32f3383a-595f-47a6-b1e4-824286298fa7-000000@email.amazonses.com>"
+        },
+        "123": {
+          "uid": 123,
+          "subject": "[Slack] Asmita Aryal mentioned you in #general",
+          "from": "Slack <notification@slack.com>",
+          "date": "Tue, 17 Sep 2024 08:12:20 +0000",
+          "seen": false,
+          "message_id": "<01010191ff0a246d-57d8579d-201d-4553-abc5-42edbaf92de4-000000@us-west-2.amazonses.com>"
+        },
+        "68": {
+          "uid": 68,
+          "subject": "[Slack] Entegrasources updates for the week of June 30th, 2024",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 8 Jul 2024 04:53:21 +0000",
+          "seen": true,
+          "message_id": "<0100019090b075ad-c5c2c646-72a0-44ac-8b0f-fe3c3d2171a2-000000@email.amazonses.com>"
+        },
+        "164": {
+          "uid": 164,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Tue, 12 Nov 2024 04:38:45 +0000",
+          "seen": false,
+          "message_id": "<010001931eaabb25-6a280288-6293-434d-abbb-ddb3d4138950-000000@email.amazonses.com>"
+        },
+        "64": {
+          "uid": 64,
+          "subject": "Final call: Secure your spot to see Slack lists in action",
+          "from": "\"Slack\" <no-reply@email.slackhq.com>",
+          "date": "Mon, 24 Jun 2024 18:47:47 -0600",
+          "seen": true,
+          "message_id": "<841602d1-7be7-4ac6-877d-92a349d9e0fd@ind1s01mta1232.xt.local>"
+        },
+        "489": {
+          "uid": 489,
+          "subject": "Follow-Up on Our Recent Discussion",
+          "from": "Pawan Ojha <pawnaojha111@gmail.com>",
+          "date": "Wed, 26 Nov 2025 07:05:47 +0545",
+          "seen": true,
+          "message_id": "<CABsv+PrGpNOvHYtkGwLLE29Sf_uJgrfFhT+zVd9QstDMYtKYkg@mail.gmail.com>"
+        },
+        "94": {
+          "uid": 94,
+          "subject": "[Slack] Asmita Aryal mentioned you in #general",
+          "from": "Slack <notification@slack.com>",
+          "date": "Thu, 22 Aug 2024 04:39:23 +0000",
+          "seen": false,
+          "message_id": "<010001917861d710-2042faf6-5e85-402e-841a-9b7af100659f-000000@email.amazonses.com>"
+        },
+        "106": {
+          "uid": 106,
+          "subject": "Kritina Lakandri just joined your workspace!",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Sun, 8 Sep 2024 03:25:32 +0000",
+          "seen": true,
+          "message_id": "<01000191cfaa56ec-f1b7c216-f51a-4cfc-9342-1afa5085fb0f-000000@email.amazonses.com>"
+        },
+        "336": {
+          "uid": 336,
+          "subject": "With templates, you’re already halfway there.",
+          "from": "n8n.io <hello@info.n8n.io>",
+          "date": "Fri, 11 Jul 2025 07:00:05 +0000",
+          "seen": true,
+          "message_id": "<20250711070005.8f1a63b4f857c17d@cio56699.info.n8n.io>"
+        },
+        "424": {
+          "uid": 424,
+          "subject": "Secure link to log in to Claude.ai |  2025-11-03 09:17:55",
+          "from": "Anthropic <no-reply-8LrIgzi561AUvieMhg1a_w@mail.anthropic.com>",
+          "date": "Mon, 03 Nov 2025 03:32:55 +0000 (UTC)",
+          "seen": true,
+          "message_id": "<ROa_7r6XTu2_uPJcgDA4-Q@geopod-ismtpd-16>"
+        },
+        "56": {
+          "uid": 56,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Wed, 12 Jun 2024 05:37:12 +0000",
+          "seen": true,
+          "message_id": "<010101900af341a2-c21ed232-0d66-406e-be31-a8155e92313f-000000@us-west-2.amazonses.com>"
+        },
+        "320": {
+          "uid": 320,
+          "subject": "Share passwords the LastPass way",
+          "from": "LastPass <replies@m.lastpass.com>",
+          "date": "Tue, 1 Jul 2025 09:06:38 -0500 (CDT)",
+          "seen": true,
+          "message_id": "<1641334032.158615868.1751378798824@abmktmail-batch1e.marketo.org>"
+        },
+        "119": {
+          "uid": 119,
+          "subject": "[Slack] Entegrasources updates for the week of September 8th, 2024",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 16 Sep 2024 04:53:59 +0000",
+          "seen": true,
+          "message_id": "<01010191f92e30e8-388ec30c-5c24-46d6-b8f0-e5e2b4aeed2e-000000@us-west-2.amazonses.com>"
+        },
+        "468": {
+          "uid": 468,
+          "subject": "pawan bro, i want you help.",
+          "from": "Pawan Ojha <pawnaojha111@gmail.com>",
+          "date": "Tue, 25 Nov 2025 07:33:17 +0545",
+          "seen": true,
+          "message_id": "<CABsv+PrvpzyYQicvjiX7uLwFCbt0HOT36n8smCBsXu8Z25KY8A@mail.gmail.com>"
+        },
+        "498": {
+          "uid": 498,
+          "subject": "Your Pro trial ends in 3 days",
+          "from": "Anthropic <no-reply-Si0TQG936SoHbYGs2M8kmw@mail.anthropic.com>",
+          "date": "Thu, 27 Nov 2025 05:18:33 +0000 (UTC)",
+          "seen": true,
+          "message_id": "<eDj2RrhLRleBMAo_kU5hqA@geopod-ismtpd-93>"
+        },
+        "197": {
+          "uid": 197,
+          "subject": "[Slack] Ishwor Tamang sent you a message",
+          "from": "Slack <notification@slack.com>",
+          "date": "Tue, 7 Jan 2025 08:42:12 +0000",
+          "seen": true,
+          "message_id": "<010001943fedbcdd-df036061-94d0-4aab-a2f1-acc32244a390-000000@email.amazonses.com>"
+        },
+        "113": {
+          "uid": 113,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Wed, 11 Sep 2024 03:53:43 +0000",
+          "seen": false,
+          "message_id": "<01000191df3738df-dcfd8d92-ad90-4b5a-b1f6-5a8d0d501005-000000@email.amazonses.com>"
+        },
+        "102": {
+          "uid": 102,
+          "subject": "[Slack] Asmita Aryal mentioned you in #general",
+          "from": "Slack <notification@slack.com>",
+          "date": "Tue, 3 Sep 2024 09:12:27 +0000",
+          "seen": false,
+          "message_id": "<01000191b7282627-9326c22f-23b0-481a-a2f4-28ec8d09119b-000000@email.amazonses.com>"
+        },
+        "92": {
+          "uid": 92,
+          "subject": "[Slack] Asmita Aryal mentioned you in #general",
+          "from": "Slack <notification@slack.com>",
+          "date": "Wed, 21 Aug 2024 07:54:30 +0000",
+          "seen": false,
+          "message_id": "<0101019173ee1bcc-3d68bf72-e973-4ef0-85e3-fb4bb1707ebe-000000@us-west-2.amazonses.com>"
+        },
+        "306": {
+          "uid": 306,
+          "subject": "Your account has been accessed from a new IP address",
+          "from": "\"Cloudflare\" <noreply@notify.cloudflare.com>",
+          "date": "Tue, 10 Jun 2025 09:04:44 +0000",
+          "seen": true,
+          "message_id": "<E8.E8.53136.C25F7486@i-0a095cab0f323650f.mta1vrest.sd.prd.sparkpost>"
+        },
+        "177": {
+          "uid": 177,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Thu, 5 Dec 2024 05:27:54 +0000",
+          "seen": false,
+          "message_id": "<010101939549fcbe-9ab7f567-ccd1-4322-87b2-d9bb85385f69-000000@us-west-2.amazonses.com>"
+        },
+        "261": {
+          "uid": 261,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Fri, 28 Mar 2025 08:23:15 +0000",
+          "seen": false,
+          "message_id": "<01000195dbd921e8-5df40e46-7c49-47f1-932f-4efa03e8b4d8-000000@email.amazonses.com>"
+        },
+        "192": {
+          "uid": 192,
+          "subject": "[Slack] Asmita Aryal mentioned you in #general",
+          "from": "Slack <notification@slack.com>",
+          "date": "Tue, 31 Dec 2024 05:41:35 +0000",
+          "seen": false,
+          "message_id": "<010001941b3bdb33-5d39cdde-7d63-4658-b0de-3d47e3c5c786-000000@email.amazonses.com>"
+        },
+        "117": {
+          "uid": 117,
+          "subject": "[Slack] Rohit sent you a message",
+          "from": "Slack <notification@slack.com>",
+          "date": "Fri, 13 Sep 2024 08:39:17 +0000",
+          "seen": true,
+          "message_id": "<01000191ea896055-cfeb9e17-8ed3-4d59-b26c-3a39e6a2ee50-000000@email.amazonses.com>"
+        },
+        "502": {
+          "uid": 502,
+          "subject": "FE Report",
+          "from": "Pawan Ojha <pawnaojha111@gmail.com>",
+          "date": "Fri, 28 Nov 2025 10:17:35 +0545",
+          "seen": true,
+          "message_id": "<CABsv+PpxNC74cx1+yosK9GjNyhgf4zm=AZxag-t2foZJndhkeg@mail.gmail.com>"
+        },
+        "254": {
+          "uid": 254,
+          "subject": "[Slack] Asmita Aryal mentioned you in #general",
+          "from": "Slack <notification@slack.com>",
+          "date": "Tue, 18 Mar 2025 07:18:12 +0000",
+          "seen": true,
+          "message_id": "<01010195a81dfd71-8d974e0a-548c-4382-99e0-5a962c0bd84f-000000@us-west-2.amazonses.com>"
+        },
+        "199": {
+          "uid": 199,
+          "subject": "🎉 Limited time offer: 50% off Slack Pro for 3 months!",
+          "from": "\"Slack\" <no-reply@email.slackhq.com>",
+          "date": "Tue, 07 Jan 2025 10:50:58 -0600",
+          "seen": false,
+          "message_id": "<ebdba997-56e8-4fae-ace3-134d7b27b151@ind1s01mta677.xt.local>"
+        },
+        "386": {
+          "uid": 386,
+          "subject": "[Alert] Certificate transparency monitoring for writemycdr.com",
+          "from": "\"Cloudflare\" <noreply@notify.cloudflare.com>",
+          "date": "Wed, 10 Sep 2025 01:14:35 +0000",
+          "seen": true,
+          "message_id": "<8F.8C.40885.BF0D0C86@i-055226b7cf7ea9509.mta1vrest.sd.prd.sparkpost>"
+        },
+        "185": {
+          "uid": 185,
+          "subject": "​​Get ready for the holidays with Slack",
+          "from": "\"Slack\" <no-reply@email.slackhq.com>",
+          "date": "Fri, 20 Dec 2024 07:04:54 -0600",
+          "seen": false,
+          "message_id": "<48fd86f7-6342-4e58-bcf6-a316f0e22e79@ind1s01mta683.xt.local>"
+        },
+        "376": {
+          "uid": 376,
+          "subject": "Security that scales with your team",
+          "from": "LastPass <replies@m.lastpass.com>",
+          "date": "Wed, 27 Aug 2025 09:06:17 -0500 (CDT)",
+          "seen": true,
+          "message_id": "<1967729147.55574802.1756303577012@abmktmail-batch1d.marketo.org>"
+        },
+        "296": {
+          "uid": 296,
+          "subject": "Welcome to LastPass",
+          "from": "LastPass <replies@t.lastpass.com>",
+          "date": "Fri, 6 Jun 2025 08:11:41 +0000 (UTC)",
+          "seen": true,
+          "message_id": "<1036865265.11035831749197501189.JavaMail.app@ap42-ca-ue1.prod.awspr>"
+        },
+        "269": {
+          "uid": 269,
+          "subject": "Ishwor Tamang sent you a message",
+          "from": "Slack <notification@slack.com>",
+          "date": "Fri, 18 Apr 2025 07:39:09 +0000",
+          "seen": true,
+          "message_id": "<0101019647d6501e-85354795-df8b-42ae-ba8b-5308186391e8-000000@us-west-2.amazonses.com>"
+        },
+        "148": {
+          "uid": 148,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Wed, 23 Oct 2024 04:53:48 +0000",
+          "seen": false,
+          "message_id": "<01010192b7b9506e-0030e361-cb50-4bd9-8767-4f8062339f30-000000@us-west-2.amazonses.com>"
+        },
+        "151": {
+          "uid": 151,
+          "subject": "[Slack] Entegrasources updates for the week of October 20th, 2024",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 28 Oct 2024 05:10:47 +0000",
+          "seen": false,
+          "message_id": "<01010192d188ab03-d5f18790-a403-4071-a05c-98b6fdd46f5e-000000@us-west-2.amazonses.com>"
+        },
+        "238": {
+          "uid": 238,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Tue, 25 Feb 2025 02:49:47 +0000",
+          "seen": false,
+          "message_id": "<010101953b02b451-4fc9f4ba-f296-4ed3-975f-b7eefecffed4-000000@us-west-2.amazonses.com>"
+        },
+        "352": {
+          "uid": 352,
+          "subject": "Your n8n trial has ended",
+          "from": "n8n.io <hello@info.n8n.io>",
+          "date": "Thu, 24 Jul 2025 00:01:43 +0000",
+          "seen": true,
+          "message_id": "<20250724000143.931c77f3fd47ae95@cio56699.info.n8n.io>"
+        },
+        "111": {
+          "uid": 111,
+          "subject": "[Slack] Asmita Aryal mentioned you in #general",
+          "from": "Slack <notification@slack.com>",
+          "date": "Mon, 9 Sep 2024 04:54:21 +0000",
+          "seen": false,
+          "message_id": "<01010191d522011b-1bb15ba5-1ada-40bd-89f1-4718a75bfd85-000000@us-west-2.amazonses.com>"
+        },
+        "67": {
+          "uid": 67,
+          "subject": "[Slack] Entegrasources updates for the week of June 23rd, 2024",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 1 Jul 2024 04:27:37 +0000",
+          "seen": true,
+          "message_id": "<010001906c8c6037-711b4998-8f77-4114-b29e-cbed939fb121-000000@email.amazonses.com>"
+        },
+        "195": {
+          "uid": 195,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Mon, 6 Jan 2025 09:03:55 +0000",
+          "seen": false,
+          "message_id": "<010101943adb4174-225546b9-9a69-46c8-a0cc-f393c6d481ee-000000@us-west-2.amazonses.com>"
+        },
+        "258": {
+          "uid": 258,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Wed, 26 Mar 2025 02:05:48 +0000",
+          "seen": false,
+          "message_id": "<01000195d032dae7-b8225e45-2703-47ee-b15d-1f46419d4235-000000@email.amazonses.com>"
+        },
+        "278": {
+          "uid": 278,
+          "subject": "Ishwor Tamang sent you a message",
+          "from": "Slack <notification@slack.com>",
+          "date": "Wed, 30 Apr 2025 04:03:21 +0000",
+          "seen": true,
+          "message_id": "<0100019684dd0b7d-a8e5eb73-ffc2-4b3b-b22f-3b8d656b3b26-000000@email.amazonses.com>"
+        },
+        "159": {
+          "uid": 159,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Tue, 5 Nov 2024 07:39:12 +0000",
+          "seen": false,
+          "message_id": "<01000192fb436c3c-ede9080c-a040-420c-b788-db788146fdbf-000000@email.amazonses.com>"
+        },
+        "66": {
+          "uid": 66,
+          "subject": "Notice of Slack’s new content deletion policy for free workspaces",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Thu, 27 Jun 2024 19:43:43 +0000",
+          "seen": true,
+          "message_id": "<010001905b39a91f-7e05b62e-30d8-4c45-8f5b-1cbf7dea0370-000000@email.amazonses.com>"
+        },
+        "37": {
+          "uid": 37,
+          "subject": "Hi Pawan Ojha! Thanks for being a Slack customer, would you like to reduce your license cost?",
+          "from": "Widharma Ang <wang@salesforce.com>",
+          "date": "Sun, 12 May 2024 19:05:59 -0500",
+          "seen": true,
+          "message_id": "<CAB5ZvKFAnY24oh3Ko2wef4jHbuViWxOYLkMp75_m+wWfEiSFiw@mail.gmail.com>"
+        },
+        "300": {
+          "uid": 300,
+          "subject": "Confirm your email address on Slack",
+          "from": "Slack <no-reply-dnK4OIsP7fTTUFL7kP5KY28j@slack.com>",
+          "date": "Mon, 9 Jun 2025 04:59:34 +0000",
+          "seen": true,
+          "message_id": "<01010197530ee42a-c4953711-7607-4cec-8825-16b7a8c35e82-000000@us-west-2.amazonses.com>"
+        },
+        "478": {
+          "uid": 478,
+          "subject": "Re: Follow-Up on Our Recent Discussion",
+          "from": "Pawan Ojha <pawnaojha111@gmail.com>",
+          "date": "Tue, 25 Nov 2025 17:26:48 +0545",
+          "seen": true,
+          "message_id": "<CABsv+PpwDAtmFOZ4XjGhODdZa5v9JiMOGBpDAgPfQO1roMmngg@mail.gmail.com>"
+        },
+        "370": {
+          "uid": 370,
+          "subject": "[Slack] Entegrasources updates for the week of August 10th, 2025",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 18 Aug 2025 05:04:14 +0000",
+          "seen": true,
+          "message_id": "<01000198bb9052b9-05f60593-b70b-44ed-9204-9236a59df8a6-000000@email.amazonses.com>"
+        },
+        "397": {
+          "uid": 397,
+          "subject": "[4-7275000040018]",
+          "from": "noreply@google.com",
+          "date": "Sat, 27 Sep 2025 20:13:37 -0700",
+          "seen": true,
+          "message_id": "<08p11g00000000020b0vda0001rcf2x6gmjechn6ko30c1g6go30c9o@mail.gmail.com>"
+        },
+        "408": {
+          "uid": 408,
+          "subject": "Item shared with you: \"lit_chapter_2_&_3_discover_intra_day_mastery_&_explore_intraday.pdf\"",
+          "from": "\"abhinav silwal (via Google Drive)\" <abhinavdon234@gmail.com>",
+          "date": "Fri, 10 Oct 2025 02:44:57 +0000",
+          "seen": true,
+          "message_id": "<autogen-java-d79ca17d-a5c9-46f2-9585-4e570d442cfd@google.com>"
+        },
+        "3": {
+          "uid": 3,
+          "subject": "Rohit has invited you to work with them in Slack",
+          "from": "Slack <no-reply-oZTzRnxVUU1W8O9t9din3tlB@slack.com>",
+          "date": "Fri, 19 Apr 2024 05:35:28 +0000",
+          "seen": true,
+          "message_id": "<0100018ef4da42de-57cad2a0-660c-4eb8-b30f-e8e71bc33142-000000@email.amazonses.com>"
+        },
+        "162": {
+          "uid": 162,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Mon, 11 Nov 2024 01:53:44 +0000",
+          "seen": false,
+          "message_id": "<0101019318ed4c0a-09341a73-5d79-4b60-b83b-2e6af36a2dd7-000000@us-west-2.amazonses.com>"
+        },
+        "14": {
+          "uid": 14,
+          "subject": "Invite your team to Slack",
+          "from": "\"Slack\" <no-reply@email.slackhq.com>",
+          "date": "Sun, 21 Apr 2024 17:56:55 -0600",
+          "seen": true,
+          "message_id": "<125b9435-a1ec-460e-a0b3-4f1599350c47@ind1s01mta683.xt.local>"
+        },
+        "100": {
+          "uid": 100,
+          "subject": "[Slack] Asmita Aryal mentioned you in #general",
+          "from": "Slack <notification@slack.com>",
+          "date": "Mon, 2 Sep 2024 04:49:55 +0000",
+          "seen": false,
+          "message_id": "<01010191b1116dd4-9caf8348-b546-4b8d-8ee0-dc9f0cc9a5c0-000000@us-west-2.amazonses.com>"
+        },
+        "457": {
+          "uid": 457,
+          "subject": "Our BIGGEST sale of the year: up to 50% off!",
+          "from": "LastPass <replies@m.lastpass.com>",
+          "date": "Mon, 17 Nov 2025 13:32:15 -0600 (CST)",
+          "seen": true,
+          "message_id": "<409652468.241443245.1763407935521@abmktmail-batch1i.marketo.org>"
+        },
+        "423": {
+          "uid": 423,
+          "subject": "Secure link to log in to Claude.ai |  2025-10-31 16:51:38",
+          "from": "Anthropic <no-reply-GcPYFkaB98XdpMYZLsnbkw@mail.anthropic.com>",
+          "date": "Fri, 31 Oct 2025 11:06:38 +0000 (UTC)",
+          "seen": true,
+          "message_id": "<Xqj7yIrtRL-zVFfhmpvugg@geopod-ismtpd-canary-0>"
+        },
+        "86": {
+          "uid": 86,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Thu, 15 Aug 2024 04:35:46 +0000",
+          "seen": true,
+          "message_id": "<0101019154520224-b18efc8f-28cc-4d8e-aa60-87ae132defe9-000000@us-west-2.amazonses.com>"
+        },
+        "219": {
+          "uid": 219,
+          "subject": "[Video] Level up Local: 5 Powerful Features",
+          "from": "Local <hello@localwp.com>",
+          "date": "Wed, 29 Jan 2025 09:02:38 -0600",
+          "seen": true,
+          "message_id": "<1738162958062.825566f9-ee7c-4c6e-8775-6322b9bd3c9a@bf58x.hubspotemail.net>"
+        },
+        "82": {
+          "uid": 82,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Tue, 13 Aug 2024 03:21:27 +0000",
+          "seen": false,
+          "message_id": "<0100019149c13f73-6f2a9e00-8482-45f2-b553-5e1bce1ee4cd-000000@email.amazonses.com>"
+        },
+        "53": {
+          "uid": 53,
+          "subject": "[Slack] Entegrasources updates for the week of June 2nd, 2024",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 10 Jun 2024 05:01:32 +0000",
+          "seen": true,
+          "message_id": "<010001900085e0f3-f30c8974-613a-45da-908e-74917920a02f-000000@email.amazonses.com>"
+        },
+        "500": {
+          "uid": 500,
+          "subject": "Secure link to log in to Claude.ai |  2025-11-27 18:25:04",
+          "from": "Anthropic <no-reply-iEXTuG6Zp09y2ASeNDMGKQ@mail.anthropic.com>",
+          "date": "Thu, 27 Nov 2025 12:40:04 +0000 (UTC)",
+          "seen": true,
+          "message_id": "<RcCT3oUxRnC1Tapi18dp0Q@geopod-ismtpd-6>"
+        },
+        "173": {
+          "uid": 173,
+          "subject": "[Slack] New messages from Slackbot and CB _ Riha Baidhya in Entegrasources",
+          "from": "Slack <notification@slack.com>",
+          "date": "Sun, 1 Dec 2024 03:49:18 +0000",
+          "seen": false,
+          "message_id": "<01010193805649cd-5fadd91a-df60-444a-b4e0-8d83460254d4-000000@us-west-2.amazonses.com>"
+        },
+        "30": {
+          "uid": 30,
+          "subject": "[Slack] Entegrasources updates for the week of April 28th, 2024",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 6 May 2024 05:10:40 +0000",
+          "seen": true,
+          "message_id": "<0101018f4c4faa22-14ce61ad-b534-4117-b66a-215c2b43f6b1-000000@us-west-2.amazonses.com>"
+        },
+        "466": {
+          "uid": 466,
+          "subject": "Re: This is a test mail",
+          "from": "Pawan Ojha <pawnaojha111@gmail.com>",
+          "date": "Mon, 24 Nov 2025 18:34:31 +0545",
+          "seen": true,
+          "message_id": "<CABsv+PoJ=0gsd-r9YRT6iydnKfqW16J0x6mQ2892aFoZHns4Zg@mail.gmail.com>"
+        },
+        "412": {
+          "uid": 412,
+          "subject": "This is a test email sent to verify that the system is functioning correctly.",
+          "from": "Priya Sharma <priya@cdraustraliamigration.com>",
+          "date": "Tue, 14 Oct 2025 06:51:10 +0000",
+          "seen": true,
+          "message_id": "<RQ30LCQHGRU4.V0ZZMNBHJPD41@mailcore-6dd664cb4f-vqqzl>"
+        },
+        "327": {
+          "uid": 327,
+          "subject": "Please Confirm Your PhET Email Address",
+          "from": "PhET Interactive Simulations <phetmail@colorado.edu>",
+          "date": "Tue, 08 Jul 2025 09:06:43 +0000",
+          "seen": true,
+          "message_id": "<849909aa-23c9-4370-a4b2-e3c1efc2f0a3@colorado.edu>"
+        },
+        "227": {
+          "uid": 227,
+          "subject": "[Slack] ORB_Bijita Tamang sent you a message",
+          "from": "Slack <notification@slack.com>",
+          "date": "Tue, 4 Feb 2025 06:24:33 +0000",
+          "seen": true,
+          "message_id": "<01000194cfa1c85b-cfb79332-d389-41db-929f-f558432dfd12-000000@email.amazonses.com>"
+        },
+        "207": {
+          "uid": 207,
+          "subject": "[Slack] Entegrasources updates for the week of January 5th, 2025",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 13 Jan 2025 05:12:23 +0000",
+          "seen": false,
+          "message_id": "<010001945e13cd73-fdf2afd4-3c3b-4a46-9561-32c9ac461855-000000@email.amazonses.com>"
+        },
+        "383": {
+          "uid": 383,
+          "subject": "[Alert] Certificate transparency monitoring for writemycdr.com",
+          "from": "\"Cloudflare\" <noreply@notify.cloudflare.com>",
+          "date": "Tue, 09 Sep 2025 22:38:05 +0000",
+          "seen": true,
+          "message_id": "<DA.DC.23767.D4CA0C86@i-0a502af9d35ddd5dd.mta3vrest.sd.prd.sparkpost>"
+        },
+        "375": {
+          "uid": 375,
+          "subject": "[Hugging Face] You've been upgraded to Xet!",
+          "from": "Hugging Face Xet Support <website+xet@huggingface.co>",
+          "date": "Wed, 27 Aug 2025 01:21:00 +0000",
+          "seen": true,
+          "message_id": "<01000198e91d2f13-55df60d5-787d-477f-a68d-1a9b90645a6a-000000@email.amazonses.com>"
+        },
+        "181": {
+          "uid": 181,
+          "subject": "Content older than one year will be deleted from your free workspace starting January 28th, 2025",
+          "from": "Slack <no-reply@slack.com>",
+          "date": "Tue, 10 Dec 2024 10:30:11 +0000",
+          "seen": false,
+          "message_id": "<01010193b01e89da-e0e00e65-c551-421b-a0bb-225165aef9f4-000000@us-west-2.amazonses.com>"
+        },
+        "31": {
+          "uid": 31,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Tue, 7 May 2024 07:34:30 +0000",
+          "seen": true,
+          "message_id": "<0100018f51f9b509-658fb64d-2cfa-40ed-857e-4cefa1002e71-000000@email.amazonses.com>"
+        },
+        "284": {
+          "uid": 284,
+          "subject": "[Slack] Entegrasources updates for the week of May 11th, 2025",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 19 May 2025 04:56:38 +0000",
+          "seen": true,
+          "message_id": "<01010196e6e6aa7a-00ea20dc-4778-426b-9ae8-f3cde569cbf9-000000@us-west-2.amazonses.com>"
+        },
+        "404": {
+          "uid": 404,
+          "subject": "[Slack] Entegrasources updates for the week of September 28th, 2025",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 6 Oct 2025 04:50:11 +0000",
+          "seen": true,
+          "message_id": "<01010199b7db1197-ca17e163-2b05-4222-994d-813df355ae99-000000@us-west-2.amazonses.com>"
+        },
+        "214": {
+          "uid": 214,
+          "subject": "[Hugging Face] Click this link to confirm your email address",
+          "from": "huggingface <website@huggingface.co>",
+          "date": "Thu, 23 Jan 2025 08:45:23 +0000",
+          "seen": true,
+          "message_id": "<0100019492566847-36b99cf1-8475-426f-9c5e-79df9b7b6b26-000000@email.amazonses.com>"
+        },
+        "410": {
+          "uid": 410,
+          "subject": "This is a test email sent to verify",
+          "from": "Rajni Malhotra <raj@cdrwritersaustralia.com>",
+          "date": "Tue, 14 Oct 2025 03:24:22 +0000",
+          "seen": true,
+          "message_id": "<N5OLIC5GGRU4.EU875N1V5QI13@mailcore-6dd664cb4f-vqqzl>"
+        },
+        "310": {
+          "uid": 310,
+          "subject": "Enjoy LastPass without limits",
+          "from": "LastPass <replies@m.lastpass.com>",
+          "date": "Wed, 18 Jun 2025 08:00:53 -0500 (CDT)",
+          "seen": true,
+          "message_id": "<328938249.369883100.1750251653732@abmktmail-batch1j.marketo.org>"
+        },
+        "476": {
+          "uid": 476,
+          "subject": "Follow-Up on Our Recent Discussion",
+          "from": "Pawan Ojha <pawnaojha111@gmail.com>",
+          "date": "Tue, 25 Nov 2025 17:04:28 +0545",
+          "seen": true,
+          "message_id": "<CABsv+Pp9mJxnJuk+G-QCCNhynGpr=PmEqTCDCuFmrP3xrW7KTg@mail.gmail.com>"
+        },
+        "210": {
+          "uid": 210,
+          "subject": "Verify your n8n account",
+          "from": "n8n.io <hello@info.n8n.io>",
+          "date": "Mon, 20 Jan 2025 03:15:01 +0000",
+          "seen": false,
+          "message_id": "<20250120031501.0fdd7e5672583b86@cio56699.info.n8n.io>"
+        },
+        "499": {
+          "uid": 499,
+          "subject": "Secure link to log in to Claude.ai |  2025-11-27 12:30:37",
+          "from": "Anthropic <no-reply-V9v0-fMFij997cAFJpwueg@mail.anthropic.com>",
+          "date": "Thu, 27 Nov 2025 06:45:38 +0000 (UTC)",
+          "seen": true,
+          "message_id": "<AiymK1c-TSq8s8gva2XNFQ@geopod-ismtpd-81>"
+        },
+        "63": {
+          "uid": 63,
+          "subject": "Hi Pawan Ojha! Webinar - New feature Slack List to manage Projects and Task",
+          "from": "Widharma Ang <wang@salesforce.com>",
+          "date": "Mon, 24 Jun 2024 09:08:10 +0000 (GMT)",
+          "seen": true,
+          "message_id": "<dnsqF000000000000000000000000000000000000000000000SFKUPK00fbrUBOYpQkyrrPbszTn3qw@sfdc.net>"
+        },
+        "380": {
+          "uid": 380,
+          "subject": "Take your passwords everywhere",
+          "from": "LastPass <replies@m.lastpass.com>",
+          "date": "Wed, 3 Sep 2025 09:09:40 -0500 (CDT)",
+          "seen": true,
+          "message_id": "<1790720693.152666690.1756908580375@abmktmail-batch1o.marketo.org>"
+        },
+        "442": {
+          "uid": 442,
+          "subject": "Try Composer free in Cursor until November 11",
+          "from": "Cursor Team <hi@mail.cursor.com>",
+          "date": "Mon, 10 Nov 2025 18:40:18 +0000",
+          "seen": true,
+          "message_id": "<63b324e2-5adf-4683-bed9-bb055ef4406e@mtasv.net>"
+        },
+        "182": {
+          "uid": 182,
+          "subject": "Aakriti Rajbahak just joined your workspace!",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 16 Dec 2024 03:42:28 +0000",
+          "seen": false,
+          "message_id": "<01010193cd8f6927-9494ae01-bd3e-464d-a025-3c7df1bc9eeb-000000@us-west-2.amazonses.com>"
+        },
+        "239": {
+          "uid": 239,
+          "subject": "[Slack] Ishwor Tamang sent you a message",
+          "from": "Slack <notification@slack.com>",
+          "date": "Tue, 25 Feb 2025 06:56:35 +0000",
+          "seen": true,
+          "message_id": "<010101953be4a6bd-1c6ce1bb-4217-493d-bb61-9fdd51183ae4-000000@us-west-2.amazonses.com>"
+        },
+        "393": {
+          "uid": 393,
+          "subject": "[7-5619000039084]",
+          "from": "noreply@google.com",
+          "date": "Sun, 21 Sep 2025 01:37:58 -0700",
+          "seen": true,
+          "message_id": "<bgpnngnnjc000003olitl80008nlhsw6smjadhh74o30c1g6csj0e1k@mail.gmail.com>"
+        },
+        "372": {
+          "uid": 372,
+          "subject": "Stronger passwords in seconds — here’s how",
+          "from": "LastPass <replies@m.lastpass.com>",
+          "date": "Sun, 24 Aug 2025 09:02:04 -0500 (CDT)",
+          "seen": true,
+          "message_id": "<1714096918.7009861.1756044124765@abmktmail-batch1i.marketo.org>"
+        },
+        "484": {
+          "uid": 484,
+          "subject": "11MailView-tRUTNC9m.js:195 [Mail] ❌ Failed to fetch emails: undefined",
+          "from": "Pawan Ojha <pawnaojha111@gmail.com>",
+          "date": "Tue, 25 Nov 2025 18:24:46 +0545",
+          "seen": true,
+          "message_id": "<CABsv+PqwUVOviBm3kvx2vYb-77SagMa57Rt6HKLCBb42_ErUUQ@mail.gmail.com>"
+        },
+        "276": {
+          "uid": 276,
+          "subject": "Ishwor Tamang sent you a message",
+          "from": "Slack <notification@slack.com>",
+          "date": "Sun, 27 Apr 2025 07:51:24 +0000",
+          "seen": true,
+          "message_id": "<01010196763ac0af-6da487a8-97fb-4da6-951d-5c9b2a2b20c7-000000@us-west-2.amazonses.com>"
+        },
+        "172": {
+          "uid": 172,
+          "subject": "[Slack] Asmita Aryal mentioned you in #general",
+          "from": "Slack <notification@slack.com>",
+          "date": "Tue, 26 Nov 2024 05:39:22 +0000",
+          "seen": true,
+          "message_id": "<0101019366fb402e-ce0a49ef-04cc-42bf-95ca-4c3b0a41a68a-000000@us-west-2.amazonses.com>"
+        },
+        "322": {
+          "uid": 322,
+          "subject": "TEST",
+          "from": "ta@entegrasources.com.np",
+          "date": "Wed, 02 Jul 2025 07:15:06 +0545",
+          "seen": true,
+          "message_id": "<7c7d061823ea9027c4665050e4df6dd7@entegrasources.com.np>"
+        },
+        "495": {
+          "uid": 495,
+          "subject": "Secure link to log in to Claude.ai |  2025-11-26 11:21:16",
+          "from": "Anthropic <no-reply-KF-QA0YOKJsHIMi0dbLZsQ@mail.anthropic.com>",
+          "date": "Wed, 26 Nov 2025 05:36:16 +0000 (UTC)",
+          "seen": true,
+          "message_id": "<8Cr2O-KgSgieM18YlOpuMQ@geopod-ismtpd-21>"
+        },
+        "9": {
+          "uid": 9,
+          "subject": "Confirm your email address on Slack",
+          "from": "Slack <no-reply-FgWnQvEWPe2Cuv7rVYHBMfEc@slack.com>",
+          "date": "Sun, 21 Apr 2024 01:28:15 +0000",
+          "seen": true,
+          "message_id": "<0100018efe44a593-c2c5c132-c4d9-476b-8961-15fbf6cdc241-000000@email.amazonses.com>"
+        },
+        "101": {
+          "uid": 101,
+          "subject": "[Slack] Entegrasources updates for the week of August 25th, 2024",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 2 Sep 2024 05:06:28 +0000",
+          "seen": true,
+          "message_id": "<01010191b12094ac-fbb73936-345a-4305-9cc9-cb1cef1f29c4-000000@us-west-2.amazonses.com>"
+        },
+        "28": {
+          "uid": 28,
+          "subject": "Sabina Karki just joined your workspace!",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Sun, 5 May 2024 05:16:59 +0000",
+          "seen": true,
+          "message_id": "<0101018f472f15af-6a8faf70-9e41-455f-baae-e49e9e986483-000000@us-west-2.amazonses.com>"
+        },
+        "354": {
+          "uid": 354,
+          "subject": "Download your workflows",
+          "from": "n8n.io <hello@info.n8n.io>",
+          "date": "Fri, 25 Jul 2025 00:01:44 +0000",
+          "seen": true,
+          "message_id": "<20250725000144.fad7ea739e2b1724@cio56699.info.n8n.io>"
+        },
+        "121": {
+          "uid": 121,
+          "subject": "Delivery Status Notification (Failure)",
+          "from": "Mail Delivery Subsystem <mailer-daemon@bounces.mailbaby.net>",
+          "date": "Tue, 17 Sep 2024 03:15:20 +0000",
+          "seen": true,
+          "message_id": "<60963bbe-0177-0711-f98d-db6ab8ca09f0@bounces.mailbaby.net>"
+        },
+        "105": {
+          "uid": 105,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Sun, 8 Sep 2024 02:24:11 +0000",
+          "seen": false,
+          "message_id": "<01010191cf722beb-ef9e93e1-9436-471f-a14f-f47426037312-000000@us-west-2.amazonses.com>"
+        },
+        "131": {
+          "uid": 131,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Sun, 29 Sep 2024 07:13:16 +0000",
+          "seen": false,
+          "message_id": "<010101923ca0602d-5e7ca995-d32f-4354-a328-9fa8c6d69be0-000000@us-west-2.amazonses.com>"
+        },
+        "194": {
+          "uid": 194,
+          "subject": "[Slack] Entegrasources updates for the week of December 29th, 2024",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 6 Jan 2025 04:19:05 +0000",
+          "seen": false,
+          "message_id": "<0100019439d67b18-46f539a9-5f4e-4929-b4d3-09f1b9f501f7-000000@email.amazonses.com>"
+        },
+        "324": {
+          "uid": 324,
+          "subject": "Welcome to MEGA",
+          "from": "MEGA <welcome@mega.nz>",
+          "date": "Thu, 3 Jul 2025 02:39:06 +0000",
+          "seen": true,
+          "message_id": "<KH9rVl8AkypZDOjQDaGa9eD8d9eMjawwaMB4HQT7o@mega801>"
+        },
+        "60": {
+          "uid": 60,
+          "subject": "[Slack] New messages from Rupendra and Asmita Aryal in Entegrasources",
+          "from": "Slack <notification@slack.com>",
+          "date": "Mon, 17 Jun 2024 09:42:43 +0000",
+          "seen": true,
+          "message_id": "<010101902593d42f-21a87c6a-fa82-491f-b803-0d515efd0c77-000000@us-west-2.amazonses.com>"
+        },
+        "233": {
+          "uid": 233,
+          "subject": "Reeya Thapa Magar just joined your workspace!",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 17 Feb 2025 04:48:18 +0000",
+          "seen": true,
+          "message_id": "<01000195123c551a-efc4b2d3-afe8-4f42-82c0-e9770da9f90c-000000@email.amazonses.com>"
+        },
+        "22": {
+          "uid": 22,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Wed, 24 Apr 2024 08:56:36 +0000",
+          "seen": true,
+          "message_id": "<0101018f0f52338d-f1455b35-bc39-444c-ae4e-014254741b6b-000000@us-west-2.amazonses.com>"
+        },
+        "244": {
+          "uid": 244,
+          "subject": "[Slack] Asmita Aryal mentioned you in #general",
+          "from": "Slack <notification@slack.com>",
+          "date": "Tue, 4 Mar 2025 09:53:39 +0000",
+          "seen": false,
+          "message_id": "<0101019560934502-bdb0b0a6-277b-4560-a7ed-fe128d3ed549-000000@us-west-2.amazonses.com>"
+        },
+        "416": {
+          "uid": 416,
+          "subject": "[Slack] Entegrasources updates for the week of October 12th, 2025",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 20 Oct 2025 05:04:13 +0000",
+          "seen": true,
+          "message_id": "<0101019a0000f3c0-d21fd03a-fef4-4830-982f-dfd4a42cb96a-000000@us-west-2.amazonses.com>"
+        },
+        "158": {
+          "uid": 158,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Tue, 5 Nov 2024 07:22:07 +0000",
+          "seen": false,
+          "message_id": "<01000192fb33c52b-3d49c3c8-b8a5-49b3-a84c-f7b4026cd4ff-000000@email.amazonses.com>"
+        },
+        "520": {
+          "uid": 520,
+          "subject": "$20.00 payment to Anthropic, PBC was unsuccessful",
+          "from": "\"Anthropic, PBC\" <failed-payments@mail.anthropic.com>",
+          "date": "Sun, 30 Nov 2025 06:18:44 +0000",
+          "seen": true,
+          "message_id": "<0101019ad369e61c-32bf4d2a-0ade-4d7a-9c94-ddfaac76240c-000000@us-west-2.amazonses.com>"
+        },
+        "490": {
+          "uid": 490,
+          "subject": "Follow-Up on Our Recent Discussion",
+          "from": "Pawan Ojha <pawnaojha111@gmail.com>",
+          "date": "Wed, 26 Nov 2025 08:06:39 +0545",
+          "seen": true,
+          "message_id": "<CABsv+PrzLp0x+Ruos-yC0TxmJYyAwua0i4KR1o-+3uxzcNww+g@mail.gmail.com>"
+        },
+        "252": {
+          "uid": 252,
+          "subject": "[Slack] Entegrasources updates for the week of March 9th, 2025",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 17 Mar 2025 04:38:57 +0000",
+          "seen": true,
+          "message_id": "<01010195a265d44c-d8c65822-aa73-4af9-a4e4-f1862721df23-000000@us-west-2.amazonses.com>"
+        },
+        "178": {
+          "uid": 178,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Sun, 8 Dec 2024 02:10:10 +0000",
+          "seen": false,
+          "message_id": "<01000193a4080946-29221339-2b68-417e-ace3-60b42b4dd229-000000@email.amazonses.com>"
+        },
+        "399": {
+          "uid": 399,
+          "subject": "Re: [4-7275000040018]",
+          "from": "noreply@google.com",
+          "date": "Sun, 28 Sep 2025 08:14:33 -0700",
+          "seen": true,
+          "message_id": "<08p11g0000000001gnuc2g000fjaqsx6gmjechn6ko30c1g6go30c9o@mail.gmail.com>"
+        },
+        "32": {
+          "uid": 32,
+          "subject": "[Slack] Asmita Aryal mentioned you in #general",
+          "from": "Slack <notification@slack.com>",
+          "date": "Wed, 8 May 2024 01:49:46 +0000",
+          "seen": true,
+          "message_id": "<0101018f55e473d8-85254022-ae02-484f-832c-036f4e3afb50-000000@us-west-2.amazonses.com>"
+        },
+        "481": {
+          "uid": 481,
+          "subject": "[Mail] 📬 INSTANT PUSH: New mail arrived! {accountId: '688fd194-884c-4898-a3a5-d4683c250c8b', folder: 'INBOX'}",
+          "from": "Pawan Ojha <pawnaojha111@gmail.com>",
+          "date": "Tue, 25 Nov 2025 17:48:22 +0545",
+          "seen": true,
+          "message_id": "<CABsv+Pr60nTzyEKmAyTonUmZ1hAcqzhVg_Ea07Ya+vSLb95hfA@mail.gmail.com>"
+        },
+        "85": {
+          "uid": 85,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Thu, 15 Aug 2024 01:21:00 +0000",
+          "seen": true,
+          "message_id": "<01000191539fb07a-27f99e57-ced8-48e2-9225-3d737f714220-000000@email.amazonses.com>"
+        },
+        "57": {
+          "uid": 57,
+          "subject": "[Slack] New messages from Govinda Kumar Katwal and Rupendra in Entegrasources",
+          "from": "Slack <notification@slack.com>",
+          "date": "Fri, 14 Jun 2024 08:40:45 +0000",
+          "seen": true,
+          "message_id": "<0101019015e80541-c09646ef-e351-4880-bbf5-0a7ed0226563-000000@us-west-2.amazonses.com>"
+        },
+        "155": {
+          "uid": 155,
+          "subject": "[Slack] Entegrasources updates for the week of October 27th, 2024",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 4 Nov 2024 04:17:59 +0000",
+          "seen": true,
+          "message_id": "<01000192f564d786-13e360d4-b4ce-49be-a3b8-1ec4675c157e-000000@email.amazonses.com>"
+        },
+        "108": {
+          "uid": 108,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Mon, 9 Sep 2024 01:41:58 +0000",
+          "seen": false,
+          "message_id": "<01010191d471e054-2c4ffb5d-df2e-4321-a33f-f0f68b7c8bbd-000000@us-west-2.amazonses.com>"
+        },
+        "47": {
+          "uid": 47,
+          "subject": "[Slack] rojaleen nepal sent you a message",
+          "from": "Slack <notification@slack.com>",
+          "date": "Fri, 24 May 2024 05:42:23 +0000",
+          "seen": true,
+          "message_id": "<0101018fa91f2a3d-90090b76-65d9-45b6-a2a5-2d47a0ecb093-000000@us-west-2.amazonses.com>"
+        },
+        "458": {
+          "uid": 458,
+          "subject": "Secure link to log in to Claude.ai |  2025-11-21 08:31:41",
+          "from": "Anthropic <no-reply-3LCD3ORm4nY5-JOmCEsQzg@mail.anthropic.com>",
+          "date": "Fri, 21 Nov 2025 02:46:41 +0000 (UTC)",
+          "seen": true,
+          "message_id": "<3D3jgXc1QbC3eWJy-JpcwQ@geopod-ismtpd-74>"
+        },
+        "527": {
+          "uid": 527,
+          "subject": "Thunderbird Report",
+          "from": "Pawan Ojha <pawnaojha111@gmail.com>",
+          "date": "Sun, 30 Nov 2025 18:26:55 +0545",
+          "seen": true,
+          "message_id": "<CABsv+PqTqvnTEtPjZoiFuDWWYijAXXRpAh6ypzQehG+hkxzN1g@mail.gmail.com>"
+        },
+        "480": {
+          "uid": 480,
+          "subject": "INBOX MailView.tsx:229 [Mail] Push data:",
+          "from": "Pawan Ojha <pawnaojha111@gmail.com>",
+          "date": "Tue, 25 Nov 2025 17:46:20 +0545",
+          "seen": true,
+          "message_id": "<CABsv+PoP0FoNWvhRkd4bP0GpwCwFGmURTHDoHgvPjEdM8BaRRQ@mail.gmail.com>"
+        },
+        "339": {
+          "uid": 339,
+          "subject": "[Alert] Certificate transparency monitoring for writemycdr.com",
+          "from": "\"Cloudflare\" <noreply@notify.cloudflare.com>",
+          "date": "Sat, 12 Jul 2025 20:03:00 +0000",
+          "seen": true,
+          "message_id": "<62.FC.55871.47FB2786@i-055226b7cf7ea9509.mta1vrest.sd.prd.sparkpost>"
+        },
+        "186": {
+          "uid": 186,
+          "subject": "[Slack] Entegrasources updates for the week of December 15th, 2024",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 23 Dec 2024 05:01:59 +0000",
+          "seen": false,
+          "message_id": "<01010193f1e4b9f1-85923ee1-82b4-41cf-8424-064a32dee540-000000@us-west-2.amazonses.com>"
+        },
+        "24": {
+          "uid": 24,
+          "subject": "Find out why work flows faster in Slack channels",
+          "from": "\"Slack\" <no-reply@email.slackhq.com>",
+          "date": "Mon, 29 Apr 2024 17:33:35 -0600",
+          "seen": true,
+          "message_id": "<c14c6bda-2fd0-4769-8876-554369fa7a9b@ind1s01mta678.xt.local>"
+        },
+        "12": {
+          "uid": 12,
+          "subject": "Invite your team to Slack",
+          "from": "\"Slack\" <no-reply@email.slackhq.com>",
+          "date": "Sun, 21 Apr 2024 17:56:37 -0600",
+          "seen": true,
+          "message_id": "<8f1dc85b-f828-415e-b8ae-43f3edbcdd4c@ind1s01mta943.xt.local>"
+        },
+        "87": {
+          "uid": 87,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Thu, 15 Aug 2024 07:12:16 +0000",
+          "seen": false,
+          "message_id": "<0100019154e14b8c-19aad7fe-c814-4679-9f81-5eb35e819141-000000@email.amazonses.com>"
+        },
+        "501": {
+          "uid": 501,
+          "subject": "Secure link to log in to Claude.ai |  2025-11-28 09:27:59",
+          "from": "Anthropic <no-reply-pkqCEYxatilIHVp49uRl4w@mail.anthropic.com>",
+          "date": "Fri, 28 Nov 2025 03:42:59 +0000 (UTC)",
+          "seen": true,
+          "message_id": "<-zPxIQ8DTwO-wo4cmQ5DQw@geopod-ismtpd-85>"
+        },
+        "286": {
+          "uid": 286,
+          "subject": "Google Calendar mentioned you in #Google Calendar",
+          "from": "Slack <notification@slack.com>",
+          "date": "Sat, 24 May 2025 01:33:30 +0000",
+          "seen": true,
+          "message_id": "<01010196ffec7c1d-8b6e426f-2cae-45d4-9dec-eb0fcae47537-000000@us-west-2.amazonses.com>"
+        },
+        "157": {
+          "uid": 157,
+          "subject": "Ishwor Tamang just joined your workspace!",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Tue, 5 Nov 2024 01:34:25 +0000",
+          "seen": true,
+          "message_id": "<01010192f9f573a8-745f4012-bc73-4743-aae5-29fffd13b40e-000000@us-west-2.amazonses.com>"
+        },
+        "8": {
+          "uid": 8,
+          "subject": "[Slack] Sandhya Gautam sent you a message",
+          "from": "Slack <notification@slack.com>",
+          "date": "Fri, 19 Apr 2024 08:18:23 +0000",
+          "seen": true,
+          "message_id": "<0101018ef56f6b9f-dceb9466-5ee0-404d-b6e3-8a33d9878851-000000@us-west-2.amazonses.com>"
+        },
+        "220": {
+          "uid": 220,
+          "subject": "Slack confirmation code: B8E-4UD",
+          "from": "Slack <no-reply-qwr6kkqJvoXwJG4epCC9Vuy0@slack.com>",
+          "date": "Thu, 30 Jan 2025 07:01:17 +0000",
+          "seen": true,
+          "message_id": "<01010194b6039dd1-14e3403a-5ecb-4726-a12e-29c986ad8aad-000000@us-west-2.amazonses.com>"
+        },
+        "450": {
+          "uid": 450,
+          "subject": "Re: Hello, I attempted to make a payment for my NameSilo account, but t...",
+          "from": "Ijonk from NameSilo.com <ijonk@namesilocom.intercom-mail.com>",
+          "date": "Mon, 17 Nov 2025 02:03:50 +0000",
+          "seen": true,
+          "message_id": "<ad3de74a-66e59c9f-1763345030-215471803512625-1278875@namesilocom.intercom-mail-300.com>"
+        },
+        "308": {
+          "uid": 308,
+          "subject": "Generate unique passwords for total security",
+          "from": "LastPass <replies@m.lastpass.com>",
+          "date": "Sat, 14 Jun 2025 09:01:43 -0500 (CDT)",
+          "seen": true,
+          "message_id": "<1902484965.315804243.1749909703603@abmktmail-batch1c.marketo.org>"
+        },
+        "451": {
+          "uid": 451,
+          "subject": "Re: Hello, I attempted to make a payment for my NameSilo account, but t...",
+          "from": "Fin from NameSilo.com <operator@namesilocom.intercom-mail.com>",
+          "date": "Mon, 17 Nov 2025 02:17:13 +0000",
+          "seen": true,
+          "message_id": "<f6b79502-57d903bc-1763345833-215471803512625-1278875@namesilocom.intercom-mail-300.com>"
+        },
+        "21": {
+          "uid": 21,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Wed, 24 Apr 2024 08:21:45 +0000",
+          "seen": true,
+          "message_id": "<0100018f0f3249e1-42e6d578-6f22-483d-a2c5-1a42f57da649-000000@email.amazonses.com>"
+        },
+        "81": {
+          "uid": 81,
+          "subject": "[Slack] Entegrasources updates for the week of August 4th, 2024",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 12 Aug 2024 04:22:27 +0000",
+          "seen": true,
+          "message_id": "<0101019144d2bd7c-3dc5f81a-b425-43a6-884e-5ee51ba9cceb-000000@us-west-2.amazonses.com>"
+        },
+        "418": {
+          "uid": 418,
+          "subject": "Secure link to log in to Claude.ai |  2025-10-29 23:00:39",
+          "from": "Anthropic <no-reply-TG95GtbQk4yJepm4WIOK0g@mail.anthropic.com>",
+          "date": "Wed, 29 Oct 2025 17:15:39 +0000 (UTC)",
+          "seen": true,
+          "message_id": "<8m74zc2vSESYgQoMrDHyEg@geopod-ismtpd-28>"
+        },
+        "434": {
+          "uid": 434,
+          "subject": "[Alert] Certificate transparency monitoring for writemycdr.com",
+          "from": "\"Cloudflare\" <noreply@notify.cloudflare.com>",
+          "date": "Sat, 08 Nov 2025 01:27:39 +0000",
+          "seen": true,
+          "message_id": "<F4.3D.25856.B8C9E096@i-0860b2828aff6665d.mta1vrest.sd.prd.sparkpost>"
+        },
+        "331": {
+          "uid": 331,
+          "subject": "Brave Search API verify your email",
+          "from": "Brave Search API <search-api@brave.com>",
+          "date": "Thu, 10 Jul 2025 02:36:34 +0000",
+          "seen": true,
+          "message_id": "<01010197f2311d29-257c50f5-5ac6-4bc8-9ec3-b7e39fdc83f3-000000@us-west-2.amazonses.com>"
+        },
+        "132": {
+          "uid": 132,
+          "subject": "[Slack] Entegrasources updates for the week of September 22nd, 2024",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 30 Sep 2024 04:22:56 +0000",
+          "seen": false,
+          "message_id": "<01000192412ac90e-b3702d57-c7ae-41a0-9360-7364162786fc-000000@email.amazonses.com>"
+        },
+        "374": {
+          "uid": 374,
+          "subject": "[Hugging Face] Your organization Gozos has been upgraded to Xet!",
+          "from": "Hugging Face Xet Support <website+xet@huggingface.co>",
+          "date": "Tue, 26 Aug 2025 20:23:42 +0000",
+          "seen": true,
+          "message_id": "<01000198e80cfdd2-898f2372-42f7-4c86-993a-2c720f4aeff3-000000@email.amazonses.com>"
+        },
+        "202": {
+          "uid": 202,
+          "subject": "Rajendra Tamang just joined your workspace!",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Wed, 8 Jan 2025 05:35:21 +0000",
+          "seen": false,
+          "message_id": "<01000194446907fa-c2a2e117-5eed-4212-b573-5b9a6e7c3d4b-000000@email.amazonses.com>"
+        },
+        "402": {
+          "uid": 402,
+          "subject": "[Alert] Certificate transparency monitoring for writemycdr.com",
+          "from": "\"Cloudflare\" <noreply@notify.cloudflare.com>",
+          "date": "Mon, 29 Sep 2025 23:18:06 +0000",
+          "seen": true,
+          "message_id": "<A3.B3.13399.EA31BD86@i-004ec8db5af163ef3.mta1vrest.sd.prd.sparkpost>"
+        },
+        "257": {
+          "uid": 257,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Tue, 25 Mar 2025 05:55:22 +0000",
+          "seen": false,
+          "message_id": "<01010195cbdeab11-398f9c38-0eab-472e-a03b-931c0408ad60-000000@us-west-2.amazonses.com>"
+        },
+        "433": {
+          "uid": 433,
+          "subject": "New: Try our model Composer 1, free for a limited time",
+          "from": "Cursor Team <hi@mail.cursor.com>",
+          "date": "Thu, 06 Nov 2025 18:55:07 +0000",
+          "seen": true,
+          "message_id": "<821f8fc1-54e6-4d00-b820-918cdefc9e2d@mtasv.net>"
+        },
+        "479": {
+          "uid": 479,
+          "subject": "Re: Follow-Up on Our Recent Discussion",
+          "from": "Pawan Ojha <pawnaojha111@gmail.com>",
+          "date": "Tue, 25 Nov 2025 17:33:04 +0545",
+          "seen": true,
+          "message_id": "<CABsv+PoaWO=NGToJee-vwrD-sn0QLyLix_QUXezC9R+mQTH_-Q@mail.gmail.com>"
+        },
+        "292": {
+          "uid": 292,
+          "subject": "Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Mon, 2 Jun 2025 02:40:07 +0000",
+          "seen": true,
+          "message_id": "<010101972e82b501-197dd75c-a5cc-4a61-9a12-a48d43204838-000000@us-west-2.amazonses.com>"
+        },
+        "528": {
+          "uid": 528,
+          "subject": "Resignation",
+          "from": "Traceur np <pawanojha441@gmail.com>",
+          "date": "Sun, 30 Nov 2025 19:54:40 +0545",
+          "seen": false,
+          "message_id": "<CANcgNip8J0D3ndum8-UO7sG_XDk+hRZbzVr_PoODGe7Gti4unQ@mail.gmail.com>"
+        },
+        "124": {
+          "uid": 124,
+          "subject": "[Slack] Asmita Aryal mentioned you in #general",
+          "from": "Slack <notification@slack.com>",
+          "date": "Tue, 17 Sep 2024 08:35:55 +0000",
+          "seen": false,
+          "message_id": "<01000191ff1fba24-9d1a98bb-bd90-49ee-a7ce-e7c4319ba7ad-000000@email.amazonses.com>"
+        },
+        "230": {
+          "uid": 230,
+          "subject": "Simplify your local deployment with Local Connect",
+          "from": "Local <hello@localwp.com>",
+          "date": "Mon, 10 Feb 2025 09:01:41 -0600",
+          "seen": true,
+          "message_id": "<1739199700515.95df5139-0e3f-41e6-b78f-e57b4fa94235@bf58x.hubspotemail.net>"
+        },
+        "497": {
+          "uid": 497,
+          "subject": "FE",
+          "from": "Pawan Ojha <pawnaojha111@gmail.com>",
+          "date": "Wed, 26 Nov 2025 14:06:43 +0545",
+          "seen": true,
+          "message_id": "<CABsv+PrSHwhSy+G1+tch0K1kqnOq7Jm-Cy6vtbKZdAXsWiUQNg@mail.gmail.com>"
+        },
+        "166": {
+          "uid": 166,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Wed, 20 Nov 2024 03:21:29 +0000",
+          "seen": false,
+          "message_id": "<010101934796dbb0-75024818-200b-4db9-a142-db30441c89ce-000000@us-west-2.amazonses.com>"
+        },
+        "122": {
+          "uid": 122,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Tue, 17 Sep 2024 06:07:23 +0000",
+          "seen": false,
+          "message_id": "<01010191fe97be59-bade0cd2-cf0f-4caa-8b1b-a5deb9684696-000000@us-west-2.amazonses.com>"
+        },
+        "485": {
+          "uid": 485,
+          "subject": "d4683c250c8b MailView.tsx:259 [Mail] selectedFolder: INBOX vs data.folder: INBOX.Sent MailView.tsx:226 [Mail] 📬 INSTANT PUSH: New mail arrived! {accountId: '688fd194-884c-4898-a3a5-d4683c250c8b', folder: 'INBOX.Sent'} MailView.tsx:227 [Mail] Current selectedAccount: 688fd194-884c-4898-a3a5-d4683c250c8b MailView.tsx:228 [Mail] Current selectedFolder: INBOX MailView.tsx:229 [Mail] Push data: {accountId: '688fd194-884c-4898-a3a5-d4683c250c8b', folder: 'INBOX.Sent'} MailView.tsx:257 [Mail] ⚠️ Conditions NOT matched. Not refreshing. MailView.tsx:258 [Mail] selectedAccount: 688fd194-884c-4898-a3a5-d4683c250c8b vs data.accountId: 688fd194-884c-4898-a3a5-d4683c250c8b MailView.tsx:259 [Mail] selectedFolder: INBOX vs data.folder: INBOX.Sent MailView.tsx:271 [Mail] 🔄 Fallback sync (IDLE should handle most new mail) MailView.tsx:485 ✨ Instant load: 50 cached emails MailView.tsx:487 ⚡ Background sync running for new emails... MailView.tsx:226 [Mail] 📬 INSTANT PUSH: New mail arriv",
+          "from": "Pawan Ojha <pawnaojha111@gmail.com>",
+          "date": "Tue, 25 Nov 2025 18:39:56 +0545",
+          "seen": true,
+          "message_id": "<CABsv+Pr7Ba8vNyF65xqBhru9KPhHxxnomnWpKh2x6nVA6XeekA@mail.gmail.com>"
+        },
+        "160": {
+          "uid": 160,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Wed, 6 Nov 2024 08:18:15 +0000",
+          "seen": false,
+          "message_id": "<01000193008d85c0-2ff86c3f-a059-45e5-b347-f404c1dc2f8b-000000@email.amazonses.com>"
+        },
+        "76": {
+          "uid": 76,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Wed, 7 Aug 2024 03:51:51 +0000",
+          "seen": false,
+          "message_id": "<010101912af6ef1a-9bd3b630-06c0-4370-be6b-2f943da809bd-000000@us-west-2.amazonses.com>"
+        },
+        "430": {
+          "uid": 430,
+          "subject": "Using Cursor's Agent",
+          "from": "Cursor Team <hi@mail.cursor.com>",
+          "date": "Thu, 06 Nov 2025 01:04:25 +0000",
+          "seen": true,
+          "message_id": "<5f535a6c-e4b6-490c-8652-f2efa8747338@mtasv.net>"
+        },
+        "431": {
+          "uid": 431,
+          "subject": "Sign in to Cursor",
+          "from": "Cursor <no-reply@cursor.sh>",
+          "date": "Thu, 06 Nov 2025 06:37:43 +0000 (UTC)",
+          "seen": true,
+          "message_id": "<wXTwtFhDS9O7VS1oNFTx4w@geopod-ismtpd-2>"
+        },
+        "251": {
+          "uid": 251,
+          "subject": "[Slack] Ishwor Tamang sent you a message",
+          "from": "Slack <notification@slack.com>",
+          "date": "Fri, 14 Mar 2025 02:37:14 +0000",
+          "seen": true,
+          "message_id": "<01000195928351d4-de9518db-cce2-487e-88bc-1385eef349c2-000000@email.amazonses.com>"
+        },
+        "346": {
+          "uid": 346,
+          "subject": "Complex automation for technical teams",
+          "from": "n8n.io <hello@info.n8n.io>",
+          "date": "Mon, 14 Jul 2025 07:00:30 +0000",
+          "seen": true,
+          "message_id": "<20250714070030.2c8fdad0a70729a2@cio56699.info.n8n.io>"
+        },
+        "6": {
+          "uid": 6,
+          "subject": "Confirm your email address on Slack",
+          "from": "Slack <no-reply-sDHQH9FKExwa6sYeMmFU7pew@slack.com>",
+          "date": "Fri, 19 Apr 2024 06:10:00 +0000",
+          "seen": true,
+          "message_id": "<0101018ef4f9e13b-621ecc25-4e3d-44e3-94ec-2e25620fffa4-000000@us-west-2.amazonses.com>"
+        },
+        "293": {
+          "uid": 293,
+          "subject": "[Slack] Entegrasources updates for the week of May 25th, 2025",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 2 Jun 2025 04:22:18 +0000",
+          "seen": true,
+          "message_id": "<010001972ee041d3-51179726-e343-4ac4-a557-330feaf8726f-000000@email.amazonses.com>"
+        },
+        "235": {
+          "uid": 235,
+          "subject": "[Slack] Entegrasources updates for the week of February 16th, 2025",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 24 Feb 2025 04:25:49 +0000",
+          "seen": true,
+          "message_id": "<0101019536344364-cb66ec45-ba24-4ec1-b0e9-c49ea675da88-000000@us-west-2.amazonses.com>"
+        },
+        "176": {
+          "uid": 176,
+          "subject": "Esther tamang just joined your workspace!",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Wed, 4 Dec 2024 06:52:10 +0000",
+          "seen": false,
+          "message_id": "<010101939070c799-52b5bbd1-f4dd-4635-9a6b-537f3532adde-000000@us-west-2.amazonses.com>"
+        },
+        "58": {
+          "uid": 58,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Sun, 16 Jun 2024 05:41:15 +0000",
+          "seen": true,
+          "message_id": "<010101901f9064a7-580d2f0d-eaa7-4fb6-a486-0b4c58b1f428-000000@us-west-2.amazonses.com>"
+        },
+        "232": {
+          "uid": 232,
+          "subject": "[Slack] Entegrasources updates for the week of February 9th, 2025",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 17 Feb 2025 04:29:20 +0000",
+          "seen": true,
+          "message_id": "<01000195122af569-c2567f2b-e81c-4835-aafc-bd03e0afdbf2-000000@email.amazonses.com>"
+        },
+        "256": {
+          "uid": 256,
+          "subject": "[Slack] Entegrasources updates for the week of March 16th, 2025",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 24 Mar 2025 05:08:27 +0000",
+          "seen": true,
+          "message_id": "<01000195c68d5bbb-88c53635-9b39-4959-a9ab-836fb302559a-000000@email.amazonses.com>"
+        },
+        "112": {
+          "uid": 112,
+          "subject": "[Slack] Entegrasources updates for the week of September 1st, 2024",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 9 Sep 2024 05:12:33 +0000",
+          "seen": true,
+          "message_id": "<01010191d532ad3c-c073b188-8656-49e2-bb5f-e4551be201df-000000@us-west-2.amazonses.com>"
+        },
+        "440": {
+          "uid": 440,
+          "subject": "Secure link to log in to Claude.ai |  2025-11-09 15:11:43",
+          "from": "Anthropic <no-reply-vVKeqsLr6ztlHvLiuVASlg@mail.anthropic.com>",
+          "date": "Sun, 09 Nov 2025 09:26:43 +0000 (UTC)",
+          "seen": true,
+          "message_id": "<D6OTS6apT0WUG8NQUBAVmw@geopod-ismtpd-28>"
+        },
+        "441": {
+          "uid": 441,
+          "subject": "[Slack] Entegrasources updates for the week of November 2nd, 2025",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 10 Nov 2025 05:08:40 +0000",
+          "seen": true,
+          "message_id": "<0101019a6c2a9341-acfe0995-b5aa-402e-a8b7-74801378e585-000000@us-west-2.amazonses.com>"
+        },
+        "409": {
+          "uid": 409,
+          "subject": "[Slack] Entegrasources updates for the week of October 5th, 2025",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 13 Oct 2025 05:03:21 +0000",
+          "seen": true,
+          "message_id": "<01010199dbf3a471-f25002bf-4625-4a73-a8d8-0834ab947165-000000@us-west-2.amazonses.com>"
+        },
+        "378": {
+          "uid": 378,
+          "subject": "What teams love most about LastPass, now 20% off",
+          "from": "LastPass <replies@m.lastpass.com>",
+          "date": "Tue, 2 Sep 2025 09:06:52 -0500 (CDT)",
+          "seen": true,
+          "message_id": "<1372423045.132333268.1756822012521@abmktmail-batch1j.marketo.org>"
+        },
+        "287": {
+          "uid": 287,
+          "subject": "Entegrasources has started a free trial of Slack Pro",
+          "from": "Slack <no-reply@slack.com>",
+          "date": "Sun, 25 May 2025 02:50:12 +0000",
+          "seen": true,
+          "message_id": "<010101970559124a-0a8f90c0-efdc-43ae-bfa1-779fb99465c6-000000@us-west-2.amazonses.com>"
+        },
+        "209": {
+          "uid": 209,
+          "subject": "Subash Chaudhary just joined your workspace!",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Wed, 15 Jan 2025 05:05:56 +0000",
+          "seen": false,
+          "message_id": "<01000194685a9e4c-502ee118-6a13-4e98-a963-6ac82e8b62b2-000000@email.amazonses.com>"
+        },
+        "289": {
+          "uid": 289,
+          "subject": "Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Mon, 26 May 2025 08:24:40 +0000",
+          "seen": true,
+          "message_id": "<010001970bb1a501-03505663-1bd3-468e-8d45-4d0b9d7d3251-000000@email.amazonses.com>"
+        },
+        "88": {
+          "uid": 88,
+          "subject": "[Slack] Asmita Aryal mentioned you in #general",
+          "from": "Slack <notification@slack.com>",
+          "date": "Fri, 16 Aug 2024 02:10:28 +0000",
+          "seen": false,
+          "message_id": "<0100019158f35849-940eda34-1b9b-4732-b3ec-6b1d0f3bd8ea-000000@email.amazonses.com>"
+        },
+        "273": {
+          "uid": 273,
+          "subject": "Growing faster just got easier. Save 40% on Starter Suite with only 15$ per user per month",
+          "from": "Widharma Ang <wang@salesforce.com>",
+          "date": "Wed, 23 Apr 2025 07:21:05 +0000 (GMT)",
+          "seen": true,
+          "message_id": "<lmEEW000000000000000000000000000000000000000000000SV5TQW00XUIKzICeQAGObqALra-B4w@sfdc.net>"
+        },
+        "54": {
+          "uid": 54,
+          "subject": "[Slack] New messages from Asmita Aryal, Rupendra, and more in Entegrasources",
+          "from": "Slack <notification@slack.com>",
+          "date": "Mon, 10 Jun 2024 05:11:33 +0000",
+          "seen": true,
+          "message_id": "<01010190008f0eb3-a8f9a05e-3930-4bf0-b2f3-77e8a8a84bbc-000000@us-west-2.amazonses.com>"
+        },
+        "349": {
+          "uid": 349,
+          "subject": "[Slack] Entegrasources updates for the week of July 13th, 2025",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 21 Jul 2025 04:47:59 +0000",
+          "seen": true,
+          "message_id": "<010101982b4f6054-851da2fd-3477-41f0-b1e9-557c9bea05ba-000000@us-west-2.amazonses.com>"
+        },
+        "236": {
+          "uid": 236,
+          "subject": "[Slack] New messages from Ishwor Tamang and Slackbot in Entegrasources",
+          "from": "Slack <notification@slack.com>",
+          "date": "Mon, 24 Feb 2025 08:56:04 +0000",
+          "seen": true,
+          "message_id": "<01000195372bacac-56e1a538-ba8c-4b27-a2dd-7686f3273713-000000@email.amazonses.com>"
+        },
+        "444": {
+          "uid": 444,
+          "subject": "$20.08 payment to Cursor was unsuccessful",
+          "from": "Cursor <failed-payments+acct_1Lb5LzB4TZWxSIGU@stripe.com>",
+          "date": "Thu, 13 Nov 2025 14:19:12 +0000",
+          "seen": true,
+          "message_id": "<0100019a7d95ab09-3fb1297f-2de2-4138-9f8c-e1849d8af4fc-000000@email.amazonses.com>"
+        },
+        "91": {
+          "uid": 91,
+          "subject": "[Slack] Asmita Aryal mentioned you in #general",
+          "from": "Slack <notification@slack.com>",
+          "date": "Tue, 20 Aug 2024 08:33:41 +0000",
+          "seen": false,
+          "message_id": "<010101916eeb9f84-365b8f8d-01b6-40a8-be9e-516d9dee6a19-000000@us-west-2.amazonses.com>"
+        },
+        "483": {
+          "uid": 483,
+          "subject": "INBOX MailView.tsx:229 [Mail] Push data:",
+          "from": "Pawan Ojha <pawnaojha111@gmail.com>",
+          "date": "Tue, 25 Nov 2025 18:16:40 +0545",
+          "seen": true,
+          "message_id": "<CABsv+PpwntLv7Z9sdtfYwn6pvE-=4NKY6YOhAwipSKJ+nBNCaw@mail.gmail.com>"
+        },
+        "332": {
+          "uid": 332,
+          "subject": "Brave Search API new user created",
+          "from": "Brave Search API <search-api@brave.com>",
+          "date": "Thu, 10 Jul 2025 02:37:54 +0000",
+          "seen": true,
+          "message_id": "<01010197f232567c-4392f6b9-5433-493a-895d-22f16006e8ec-000000@us-west-2.amazonses.com>"
+        },
+        "208": {
+          "uid": 208,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Tue, 14 Jan 2025 03:52:00 +0000",
+          "seen": false,
+          "message_id": "<0101019462f091d6-a1bfd5df-1386-4866-ba3c-9c26e4e975f4-000000@us-west-2.amazonses.com>"
+        },
+        "432": {
+          "uid": 432,
+          "subject": "Sign in to Cursor",
+          "from": "Cursor <no-reply@cursor.sh>",
+          "date": "Thu, 06 Nov 2025 06:46:23 +0000 (UTC)",
+          "seen": true,
+          "message_id": "<PymrilJjS5aFn4pKTrZpvg@geopod-ismtpd-18>"
+        },
+        "379": {
+          "uid": 379,
+          "subject": "Your magic sign in link for n8n cloud",
+          "from": "n8n.io <noreply@transactional.n8n.io>",
+          "date": "Wed, 03 Sep 2025 01:04:12 +0000",
+          "seen": true,
+          "message_id": "<20250903010412.fff6b0fbb20c26fc@cio56699.transactional.n8n.io>"
+        },
+        "226": {
+          "uid": 226,
+          "subject": "[Slack] ORB_Bijita Tamang sent you a message",
+          "from": "Slack <notification@slack.com>",
+          "date": "Tue, 4 Feb 2025 05:54:32 +0000",
+          "seen": true,
+          "message_id": "<01010194cf864b63-35e730ad-e933-4aca-95a6-d2ef4d5294fb-000000@us-west-2.amazonses.com>"
+        },
+        "347": {
+          "uid": 347,
+          "subject": "You’ve lost access—here’s how to get it back",
+          "from": "LastPass <replies@m.lastpass.com>",
+          "date": "Thu, 17 Jul 2025 09:05:13 -0500 (CDT)",
+          "seen": true,
+          "message_id": "<1253614624.78530288.1752761113969@abmktmail-batch1i.marketo.org>"
+        },
+        "491": {
+          "uid": 491,
+          "subject": "Re: FE",
+          "from": "Pawan Ojha <pawnaojha111@gmail.com>",
+          "date": "Wed, 26 Nov 2025 09:54:08 +0545",
+          "seen": true,
+          "message_id": "<CABsv+Pqr0Ri5tT0WW91KER+EmyP--WpHzXvyJcbp=w5s5qtf2g@mail.gmail.com>"
+        },
+        "200": {
+          "uid": 200,
+          "subject": "[Slack] Asmita Aryal mentioned you in #general",
+          "from": "Slack <notification@slack.com>",
+          "date": "Wed, 8 Jan 2025 02:08:23 +0000",
+          "seen": false,
+          "message_id": "<0100019443ab8da1-853d571b-2618-4fc3-b0aa-abdbdbea6e02-000000@email.amazonses.com>"
+        },
+        "355": {
+          "uid": 355,
+          "subject": "⚠️ Your passwords are safe – here's what's next",
+          "from": "LastPass <replies@m.lastpass.com>",
+          "date": "Fri, 25 Jul 2025 09:02:51 -0500 (CDT)",
+          "seen": true,
+          "message_id": "<1760122369.197136402.1753452171554@abmktmail-batch1m.marketo.org>"
+        },
+        "25": {
+          "uid": 25,
+          "subject": "Find out why work flows faster in Slack channels",
+          "from": "\"Slack\" <no-reply@email.slackhq.com>",
+          "date": "Mon, 29 Apr 2024 17:34:12 -0600",
+          "seen": true,
+          "message_id": "<7add3774-c747-4562-aac0-8ec45da290ee@ind1s01mta677.xt.local>"
+        },
+        "319": {
+          "uid": 319,
+          "subject": "[Slack] Entegrasources updates for the week of June 22nd, 2025",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 30 Jun 2025 04:41:30 +0000",
+          "seen": true,
+          "message_id": "<01000197bf23e801-e134b485-8a1f-4ffb-b878-6b2911d2fcee-000000@email.amazonses.com>"
+        },
+        "522": {
+          "uid": 522,
+          "subject": "Fe",
+          "from": "Pawan Ojha <pawnaojha111@gmail.com>",
+          "date": "Sun, 30 Nov 2025 13:33:22 +0545",
+          "seen": true,
+          "message_id": "<CABsv+PpCqeSS31EOL32Rr249f+WxGszQb+4t+O00LsmAhJxxNA@mail.gmail.com>"
+        },
+        "472": {
+          "uid": 472,
+          "subject": "Secure link to log in to Claude.ai |  2025-11-25 10:05:43",
+          "from": "Anthropic <no-reply-51CAQl17jeM5kg20lNbbow@mail.anthropic.com>",
+          "date": "Tue, 25 Nov 2025 04:20:43 +0000 (UTC)",
+          "seen": true,
+          "message_id": "<WUnY_tFGRYqd7TosIwsNwA@geopod-ismtpd-80>"
+        },
+        "97": {
+          "uid": 97,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Thu, 29 Aug 2024 02:37:31 +0000",
+          "seen": false,
+          "message_id": "<010001919bfec603-b0606ca4-5413-490f-8ca2-46875893260d-000000@email.amazonses.com>"
+        },
+        "262": {
+          "uid": 262,
+          "subject": "[Slack] Entegrasources updates for the week of March 23rd, 2025",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 31 Mar 2025 04:24:15 +0000",
+          "seen": true,
+          "message_id": "<01000195ea7168b4-bc4fcf29-b65a-45ae-a69a-356a578ac9fb-000000@email.amazonses.com>"
+        },
+        "240": {
+          "uid": 240,
+          "subject": "Save a copy of your project with just a click!",
+          "from": "Local <hello@localwp.com>",
+          "date": "Wed, 26 Feb 2025 09:02:14 -0600",
+          "seen": true,
+          "message_id": "<1740582133741.e02cab75-9f26-47a5-af7e-3f319a6c0f9a@bf58x.hubspotemail.net>"
+        },
+        "125": {
+          "uid": 125,
+          "subject": "[Slack] Asmita Aryal mentioned you in #general",
+          "from": "Slack <notification@slack.com>",
+          "date": "Tue, 17 Sep 2024 09:18:29 +0000",
+          "seen": false,
+          "message_id": "<01010191ff46b3b1-1b78a70c-7273-4a12-a1a9-62a18b71e7e2-000000@us-west-2.amazonses.com>"
+        },
+        "49": {
+          "uid": 49,
+          "subject": "[Slack] Entegrasources updates for the week of May 26th, 2024",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 3 Jun 2024 04:54:10 +0000",
+          "seen": true,
+          "message_id": "<0101018fdc72a03a-4b3e58c8-749e-43f2-baf1-f976314ae825-000000@us-west-2.amazonses.com>"
+        },
+        "215": {
+          "uid": 215,
+          "subject": "⏳Your messages will be deleted soon! Upgrade with 50% off Slack Pro",
+          "from": "\"Slack\" <no-reply@email.slackhq.com>",
+          "date": "Thu, 23 Jan 2025 14:06:10 -0600",
+          "seen": true,
+          "message_id": "<51874f34-b221-4b07-bb5d-966fac7b66db@ind1s01mta681.xt.local>"
+        },
+        "104": {
+          "uid": 104,
+          "subject": "[Slack] Asmita Aryal mentioned you in #general",
+          "from": "Slack <notification@slack.com>",
+          "date": "Thu, 5 Sep 2024 07:43:24 +0000",
+          "seen": false,
+          "message_id": "<01010191c1235866-3b54254e-b909-4f2f-8476-b5908a256ca9-000000@us-west-2.amazonses.com>"
+        },
+        "421": {
+          "uid": 421,
+          "subject": "Welcome to the Pro plan",
+          "from": "Anthropic <no-reply-M8Ba3_0jUUxhrnizIgcLRw@mail.anthropic.com>",
+          "date": "Thu, 30 Oct 2025 05:17:57 +0000 (UTC)",
+          "seen": true,
+          "message_id": "<gu87-p-vR4WB-Ek0vj9k6w@geopod-ismtpd-26>"
+        },
+        "334": {
+          "uid": 334,
+          "subject": "Your free n8n license key to unlock selected paid features",
+          "from": "n8n.io <hello@info.n8n.io>",
+          "date": "Thu, 10 Jul 2025 07:17:42 +0000",
+          "seen": true,
+          "message_id": "<20250710071742.41df69bdc9f96a98@cio56699.info.n8n.io>"
+        },
+        "427": {
+          "uid": 427,
+          "subject": "Sign up for Cursor",
+          "from": "Cursor <no-reply@cursor.sh>",
+          "date": "Wed, 05 Nov 2025 01:02:13 +0000 (UTC)",
+          "seen": true,
+          "message_id": "<3uXL-lVRSc-4na_63D2cpA@geopod-ismtpd-1>"
+        },
+        "142": {
+          "uid": 142,
+          "subject": "[Slack] Asmita Aryal mentioned you in #general",
+          "from": "Slack <notification@slack.com>",
+          "date": "Wed, 9 Oct 2024 03:24:28 +0000",
+          "seen": false,
+          "message_id": "<010101926f4e817e-cb53e479-e9ea-436e-a893-ab02870da12f-000000@us-west-2.amazonses.com>"
+        },
+        "285": {
+          "uid": 285,
+          "subject": "Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Fri, 23 May 2025 08:22:16 +0000",
+          "seen": true,
+          "message_id": "<01000196fc3c5dae-d4e5c85c-ab28-46d6-b574-30e6b499027a-000000@email.amazonses.com>"
+        },
+        "61": {
+          "uid": 61,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Wed, 19 Jun 2024 05:26:48 +0000",
+          "seen": true,
+          "message_id": "<010101902ef63f4e-644e2f09-1b98-4e20-9499-59d81777f5cf-000000@us-west-2.amazonses.com>"
+        },
+        "453": {
+          "uid": 453,
+          "subject": "[Slack] Entegrasources updates for the week of November 9th, 2025",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 17 Nov 2025 04:26:20 +0000",
+          "seen": true,
+          "message_id": "<0101019a901054b0-d00a0eab-c383-467f-9e7a-72e94334fcc4-000000@us-west-2.amazonses.com>"
+        },
+        "263": {
+          "uid": 263,
+          "subject": "[Slack] Entegrasources updates for the week of March 30th, 2025",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 7 Apr 2025 05:08:08 +0000",
+          "seen": true,
+          "message_id": "<010101960ea61a8c-732de1e2-27d8-4b5e-9cb0-0b1a966dfd45-000000@us-west-2.amazonses.com>"
+        },
+        "39": {
+          "uid": 39,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Mon, 13 May 2024 05:49:33 +0000",
+          "seen": true,
+          "message_id": "<0100018f707fc5e4-beff13f6-922e-46c5-8100-bfe4b8195510-000000@email.amazonses.com>"
+        },
+        "323": {
+          "uid": 323,
+          "subject": "MEGA email verification required",
+          "from": "MEGA <welcome@mega.nz>",
+          "date": "Thu, 3 Jul 2025 02:38:01 +0000",
+          "seen": true,
+          "message_id": "<f8g8owqQ5XNLAf3xkprZFy61F0x3WP3ASaovNTaaSs@mega801>"
+        },
+        "325": {
+          "uid": 325,
+          "subject": "Your trial expires today",
+          "from": "LastPass <replies@m.lastpass.com>",
+          "date": "Sat, 5 Jul 2025 09:00:57 -0500 (CDT)",
+          "seen": true,
+          "message_id": "<554439033.215722807.1751724057523@abmktmail-batch1m.marketo.org>"
+        },
+        "59": {
+          "uid": 59,
+          "subject": "[Slack] Entegrasources updates for the week of June 9th, 2024",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 17 Jun 2024 04:47:37 +0000",
+          "seen": true,
+          "message_id": "<010101902485a91a-07432ba3-ebf5-46dd-bc42-0ecfef9baf23-000000@us-west-2.amazonses.com>"
+        },
+        "20": {
+          "uid": 20,
+          "subject": "Give your quick reaction using emojis 🎉",
+          "from": "\"Slack\" <no-reply@email.slackhq.com>",
+          "date": "Tue, 23 Apr 2024 17:32:46 -0600",
+          "seen": true,
+          "message_id": "<0a645aef-6be1-4992-af69-2c18dc8a890f@ind1s01mta943.xt.local>"
+        },
+        "149": {
+          "uid": 149,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Thu, 24 Oct 2024 03:35:19 +0000",
+          "seen": false,
+          "message_id": "<01000192bc97d46c-413244a3-ac30-49a1-9a26-1e95fc83ed07-000000@email.amazonses.com>"
+        },
+        "144": {
+          "uid": 144,
+          "subject": "[Slack] Entegrasources updates for the week of October 6th, 2024",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 14 Oct 2024 04:42:52 +0000",
+          "seen": false,
+          "message_id": "<0100019289561112-dba6d455-003f-4f24-a4f2-8af2ec583002-000000@email.amazonses.com>"
+        },
+        "72": {
+          "uid": 72,
+          "subject": "Test",
+          "from": "Raksha Subedi <raksha.subedi1@entegrasources.com.np>",
+          "date": "Fri, 19 Jul 2024 07:11:07 +0545",
+          "seen": true,
+          "message_id": "<979bcb7b-6e90-41e5-87a3-be458d39617b@entegrasources.com.np>"
+        },
+        "311": {
+          "uid": 311,
+          "subject": "Get to know your security dashboard",
+          "from": "LastPass <replies@m.lastpass.com>",
+          "date": "Thu, 19 Jun 2025 09:04:11 -0500 (CDT)",
+          "seen": true,
+          "message_id": "<1767952361.394349790.1750341851502@abmktmail-batch1n.marketo.org>"
+        },
+        "422": {
+          "uid": 422,
+          "subject": "Secure link to log in to the Claude Console |  2025-10-30 11:05:15",
+          "from": "Anthropic <no-reply-LRzL3gpGv8I3XWOkz24-kg@mail.anthropic.com>",
+          "date": "Thu, 30 Oct 2025 05:20:15 +0000 (UTC)",
+          "seen": true,
+          "message_id": "<ylyOsiWUTfqh2grqoH6NTw@geopod-ismtpd-27>"
+        },
+        "217": {
+          "uid": 217,
+          "subject": "Welcome to Local",
+          "from": "Local <hello@localwp.com>",
+          "date": "Mon, 27 Jan 2025 09:02:07 -0600",
+          "seen": true,
+          "message_id": "<1737990126492.6da49c1a-a964-4c4b-98de-f418c3de66dd@bf58x.hubspotemail.net>"
+        },
+        "363": {
+          "uid": 363,
+          "subject": "[Alert] Certificate transparency monitoring for writemycdr.com",
+          "from": "\"Cloudflare\" <noreply@notify.cloudflare.com>",
+          "date": "Thu, 31 Jul 2025 12:30:05 +0000",
+          "seen": true,
+          "message_id": "<10.C7.23843.DC16B886@i-09e473cab3b99dff6.mta1vrest.sd.prd.sparkpost>"
+        },
+        "317": {
+          "uid": 317,
+          "subject": "Slack’s free plan will now include additional security features",
+          "from": "Slack <no-reply@slack.com>",
+          "date": "Wed, 25 Jun 2025 19:49:19 +0000",
+          "seen": true,
+          "message_id": "<01000197a8a33a8c-dd2e641f-a1ff-4f7a-b31d-ed576790bf0e-000000@email.amazonses.com>"
+        },
+        "250": {
+          "uid": 250,
+          "subject": "[Slack] Asmita Aryal mentioned you in #general",
+          "from": "Slack <notification@slack.com>",
+          "date": "Wed, 12 Mar 2025 06:10:39 +0000",
+          "seen": false,
+          "message_id": "<0101019588f9fd79-17eafa75-da0b-4b64-a20a-c046460418f5-000000@us-west-2.amazonses.com>"
+        },
+        "333": {
+          "uid": 333,
+          "subject": "Brave Search API login attempt",
+          "from": "Brave Search API <search-api@brave.com>",
+          "date": "Thu, 10 Jul 2025 02:38:14 +0000",
+          "seen": true,
+          "message_id": "<01010197f232a464-0c22bb11-cbdc-4cf7-a82b-6c9d5d86e519-000000@us-west-2.amazonses.com>"
+        },
+        "204": {
+          "uid": 204,
+          "subject": "Test mail",
+          "from": "hr <hr@entegrasources.com.np>",
+          "date": "Thu, 9 Jan 2025 07:59:20 +0545",
+          "seen": true,
+          "message_id": "<591dc239-7792-434d-9316-6bf3a2d389e7@entegrasources.com.np>"
+        },
+        "140": {
+          "uid": 140,
+          "subject": "[Slack] Asmita Aryal mentioned you in #general",
+          "from": "Slack <notification@slack.com>",
+          "date": "Sun, 6 Oct 2024 03:57:15 +0000",
+          "seen": false,
+          "message_id": "<010001925ff970dc-3a523df6-f51a-4175-b44c-805fab49ff09-000000@email.amazonses.com>"
+        },
+        "146": {
+          "uid": 146,
+          "subject": "[Slack] Entegrasources updates for the week of October 13th, 2024",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 21 Oct 2024 04:40:11 +0000",
+          "seen": false,
+          "message_id": "<01010192ad60200c-cc7c64c1-375b-463f-830f-ce9148b825f0-000000@us-west-2.amazonses.com>"
+        },
+        "362": {
+          "uid": 362,
+          "subject": "[Alert] Certificate transparency monitoring for writemycdr.com",
+          "from": "\"Cloudflare\" <noreply@notify.cloudflare.com>",
+          "date": "Thu, 31 Jul 2025 12:30:04 +0000",
+          "seen": true,
+          "message_id": "<AC.C7.56540.CC16B886@i-003733824b9ead41b.mta1vrest.sd.prd.sparkpost>"
+        },
+        "110": {
+          "uid": 110,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Mon, 9 Sep 2024 04:04:13 +0000",
+          "seen": false,
+          "message_id": "<01000191d4f41de6-29ab12c3-56a2-4dd8-983a-55c0877dbefc-000000@email.amazonses.com>"
+        },
+        "107": {
+          "uid": 107,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Sun, 8 Sep 2024 03:36:14 +0000",
+          "seen": false,
+          "message_id": "<01000191cfb421a2-a6a6d9ad-ec55-4427-872d-a2fc1a96ebd6-000000@email.amazonses.com>"
+        },
+        "523": {
+          "uid": 523,
+          "subject": "Medical report",
+          "from": "Pawan Ojha <pawnaojha111@gmail.com>",
+          "date": "Sun, 30 Nov 2025 13:44:24 +0545",
+          "seen": true,
+          "message_id": "<CABsv+Ppr4i+jBxgJZ1wAMt=jwHLQQ9Cm6=tX9H1tP2M3iOaMiQ@mail.gmail.com>"
+        },
+        "389": {
+          "uid": 389,
+          "subject": "100 days of stronger & secure passwords!",
+          "from": "LastPass <replies@m.lastpass.com>",
+          "date": "Sat, 13 Sep 2025 09:03:28 -0500 (CDT)",
+          "seen": true,
+          "message_id": "<1256067001.316160422.1757772208182@abmktmail-batch1h.marketo.org>"
+        },
+        "463": {
+          "uid": 463,
+          "subject": "Secure link to log in to Claude.ai |  2025-11-24 11:20:34",
+          "from": "Anthropic <no-reply-sN-hX0bW308kG4qrezOqVg@mail.anthropic.com>",
+          "date": "Mon, 24 Nov 2025 05:35:35 +0000 (UTC)",
+          "seen": true,
+          "message_id": "<1M9_dLo-SManR9EYYqxj0g@geopod-ismtpd-80>"
+        },
+        "455": {
+          "uid": 455,
+          "subject": "Secure link to log in to Claude.ai |  2025-11-17 16:43:48",
+          "from": "Anthropic <no-reply-gDIBSroOW-jz9imb0NuKnQ@mail.anthropic.com>",
+          "date": "Mon, 17 Nov 2025 10:58:48 +0000 (UTC)",
+          "seen": true,
+          "message_id": "<5-We1zNHQAiZ7SCBZducFg@geopod-ismtpd-36>"
+        },
+        "406": {
+          "uid": 406,
+          "subject": "LastPass Security Notification: Login attempt blocked",
+          "from": "LastPass <do-not-reply-support@lastpass.com>",
+          "date": "Thu, 09 Oct 2025 06:03:18 +0000 (UTC)",
+          "seen": true,
+          "message_id": "<8ce6e423868a030a491430c5e61d459d@lastpass.com>"
+        },
+        "247": {
+          "uid": 247,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Sun, 9 Mar 2025 09:20:08 +0000",
+          "seen": true,
+          "message_id": "<010001957a3463c4-9ff1dbf5-1f76-469f-bf51-f7d29ee21d21-000000@email.amazonses.com>"
+        },
+        "405": {
+          "uid": 405,
+          "subject": "LastPass Security Notification: Login attempt blocked",
+          "from": "LastPass <do-not-reply-support@lastpass.com>",
+          "date": "Thu, 09 Oct 2025 06:03:05 +0000 (UTC)",
+          "seen": true,
+          "message_id": "<ff89f4823c7236f63d90fd0dfce9f640@lastpass.com>"
+        },
+        "265": {
+          "uid": 265,
+          "subject": "[Slack] Ishwor Tamang sent you a message",
+          "from": "Slack <notification@slack.com>",
+          "date": "Wed, 9 Apr 2025 06:08:04 +0000",
+          "seen": true,
+          "message_id": "<010101961929b007-72866f5b-70fb-4db0-b8f6-b0d0acc5e5c6-000000@us-west-2.amazonses.com>"
+        },
+        "231": {
+          "uid": 231,
+          "subject": "Entegrasources has started a free trial of Slack Pro",
+          "from": "Slack <no-reply@slack.com>",
+          "date": "Sun, 16 Feb 2025 06:33:19 +0000",
+          "seen": true,
+          "message_id": "<010001950d761e47-226eabb3-81bf-4560-8b4f-a6f2f7b7f958-000000@email.amazonses.com>"
+        },
+        "84": {
+          "uid": 84,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Wed, 14 Aug 2024 07:26:27 +0000",
+          "seen": false,
+          "message_id": "<010001914fc7ea13-57d5d42c-01c8-4e03-8cfc-3a3c5a6097a8-000000@email.amazonses.com>"
+        },
+        "260": {
+          "uid": 260,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Fri, 28 Mar 2025 07:37:46 +0000",
+          "seen": false,
+          "message_id": "<01000195dbaf7f9c-469cb65a-d18f-4e5a-bfbe-b2604217c82e-000000@email.amazonses.com>"
+        },
+        "328": {
+          "uid": 328,
+          "subject": "Limited time offer: Save 30% on full access",
+          "from": "LastPass <replies@m.lastpass.com>",
+          "date": "Wed, 9 Jul 2025 09:05:02 -0500 (CDT)",
+          "seen": true,
+          "message_id": "<1466257863.270046557.1752069902167@abmktmail-batch1m.marketo.org>"
+        },
+        "2": {
+          "uid": 2,
+          "subject": "Slack confirmation code: RIT-IWG",
+          "from": "Slack <no-reply-8QxB4QkxKpkQ6RCFBhSnpXqp@slack.com>",
+          "date": "Fri, 19 Apr 2024 05:27:52 +0000",
+          "seen": true,
+          "message_id": "<0101018ef4d34f33-828adfd0-ed58-4c8d-b1cb-810ed0a10f7c-000000@us-west-2.amazonses.com>"
+        },
+        "425": {
+          "uid": 425,
+          "subject": "[Slack] Entegrasources updates for the week of October 26th, 2025",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 3 Nov 2025 04:41:46 +0000",
+          "seen": true,
+          "message_id": "<0101019a48056ceb-0eabfc45-1e62-403b-9cbe-a2dd6434e334-000000@us-west-2.amazonses.com>"
+        },
+        "114": {
+          "uid": 114,
+          "subject": "[Slack] Asmita Aryal mentioned you in #general",
+          "from": "Slack <notification@slack.com>",
+          "date": "Thu, 12 Sep 2024 07:50:00 +0000",
+          "seen": false,
+          "message_id": "<01000191e535e4c1-6ffa9f34-c7bd-4653-b01c-0f5b639737cc-000000@email.amazonses.com>"
+        },
+        "73": {
+          "uid": 73,
+          "subject": "[Slack] Entegrasources updates for the week of July 21st, 2024",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 29 Jul 2024 04:50:01 +0000",
+          "seen": true,
+          "message_id": "<01000190fcd2f1bd-8ba63abb-38e5-46f6-9f4e-d6ec33f9e7d3-000000@email.amazonses.com>"
+        },
+        "305": {
+          "uid": 305,
+          "subject": "You have been invited to join an account on Cloudflare",
+          "from": "\"Cloudflare\" <noreply@notify.cloudflare.com>",
+          "date": "Mon, 09 Jun 2025 07:50:47 +0000",
+          "seen": true,
+          "message_id": "<17.66.44204.75296486@i-09dc9bf4be0c4b9ea.mta1vrest.sd.prd.sparkpost>"
+        },
+        "79": {
+          "uid": 79,
+          "subject": "Durga Devi just joined your workspace!",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Fri, 9 Aug 2024 02:52:29 +0000",
+          "seen": true,
+          "message_id": "<01000191350d4b7a-b3fa07d4-9a2f-4ccc-a65d-da5c52265828-000000@email.amazonses.com>"
+        },
+        "482": {
+          "uid": 482,
+          "subject": "Secure link to log in to Claude.ai |  2025-11-25 18:08:47",
+          "from": "Anthropic <no-reply-mWPo2SJ-z_KypmbJ9PpUdQ@mail.anthropic.com>",
+          "date": "Tue, 25 Nov 2025 12:23:47 +0000 (UTC)",
+          "seen": true,
+          "message_id": "<ZOFEiFLlSAmnw9mQiugFkQ@geopod-ismtpd-49>"
+        },
+        "4": {
+          "uid": 4,
+          "subject": "Slack confirmation code: VKO-LDF",
+          "from": "Slack <no-reply-nIiuPzrhBzWKfof8CqBZufp4@slack.com>",
+          "date": "Fri, 19 Apr 2024 05:36:30 +0000",
+          "seen": true,
+          "message_id": "<0101018ef4db33fa-80f0e2f0-3a62-43f5-9379-b5ab6dce9171-000000@us-west-2.amazonses.com>"
+        },
+        "109": {
+          "uid": 109,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Mon, 9 Sep 2024 02:20:51 +0000",
+          "seen": false,
+          "message_id": "<01010191d4957832-3091b7c5-e25a-4a75-b603-c8ca5fde52b3-000000@us-west-2.amazonses.com>"
+        },
+        "70": {
+          "uid": 70,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Thu, 11 Jul 2024 02:11:20 +0000",
+          "seen": true,
+          "message_id": "<010101909f8f33d6-489bf7de-c66d-4dbb-8a4b-bcd13b0b868e-000000@us-west-2.amazonses.com>"
+        },
+        "266": {
+          "uid": 266,
+          "subject": "[Slack] Entegrasources updates for the week of April 6th, 2025",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 14 Apr 2025 04:55:40 +0000",
+          "seen": true,
+          "message_id": "<0101019632a73377-0bc0d1d0-37f0-4a9e-8d69-e8800ea9d49c-000000@us-west-2.amazonses.com>"
+        },
+        "34": {
+          "uid": 34,
+          "subject": "Hi Pawan Ojha! Looking to Improve Collaboration and Productivity with Slack for",
+          "from": "Widharma Ang <wang@salesforce.com>",
+          "date": "Wed, 8 May 2024 04:01:01 -0500",
+          "seen": true,
+          "message_id": "<CAB5ZvKFEWTuwyyUqkg1ubxovgwMxU97Ev0kMRvH_zgHx=iXMeA@mail.gmail.com>"
+        },
+        "385": {
+          "uid": 385,
+          "subject": "[Alert] Certificate transparency monitoring for writemycdr.com",
+          "from": "\"Cloudflare\" <noreply@notify.cloudflare.com>",
+          "date": "Wed, 10 Sep 2025 01:14:09 +0000",
+          "seen": true,
+          "message_id": "<F3.4A.15245.1E0D0C86@i-02860b10cb1acc969.mta1vrest.sd.prd.sparkpost>"
+        },
+        "290": {
+          "uid": 290,
+          "subject": "Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Tue, 27 May 2025 05:33:35 +0000",
+          "seen": true,
+          "message_id": "<01010197103b5da8-005e9d5d-e6bc-4f09-bb76-c9245a829394-000000@us-west-2.amazonses.com>"
+        },
+        "357": {
+          "uid": 357,
+          "subject": "Your magic sign in link for n8n cloud",
+          "from": "n8n.io <noreply@transactional.n8n.io>",
+          "date": "Tue, 29 Jul 2025 08:17:37 +0000",
+          "seen": true,
+          "message_id": "<20250729081737.e61bf7decf0003e7@cio56699.transactional.n8n.io>"
+        },
+        "221": {
+          "uid": 221,
+          "subject": "[Hugging Face] Click this link to confirm your email address",
+          "from": "huggingface <website@huggingface.co>",
+          "date": "Thu, 30 Jan 2025 07:22:08 +0000",
+          "seen": true,
+          "message_id": "<01000194b616b295-05a658c6-b03a-4678-96cb-a7878dd0c270-000000@email.amazonses.com>"
+        },
+        "27": {
+          "uid": 27,
+          "subject": "Never miss an important message",
+          "from": "\"Slack\" <no-reply@email.slackhq.com>",
+          "date": "Tue, 30 Apr 2024 17:32:24 -0600",
+          "seen": true,
+          "message_id": "<c08e81da-ddbd-4a09-9049-c64648351d0b@ind1s01mta678.xt.local>"
+        },
+        "43": {
+          "uid": 43,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Fri, 17 May 2024 07:36:22 +0000",
+          "seen": true,
+          "message_id": "<0100018f857b04a0-2b815a41-e963-41c7-80c4-43e7f6e1cd80-000000@email.amazonses.com>"
+        },
+        "18": {
+          "uid": 18,
+          "subject": "How to start a conversation in Slack",
+          "from": "\"Slack\" <no-reply@email.slackhq.com>",
+          "date": "Mon, 22 Apr 2024 17:34:32 -0600",
+          "seen": true,
+          "message_id": "<34c65251-428c-41c6-9bb7-cb9acea4646f@ind1s01mta943.xt.local>"
+        },
+        "218": {
+          "uid": 218,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Tue, 28 Jan 2025 02:51:10 +0000",
+          "seen": false,
+          "message_id": "<01010194aad1e83c-b7fa842e-d86a-4ffb-b1b3-34dacccf7262-000000@us-west-2.amazonses.com>"
+        },
+        "303": {
+          "uid": 303,
+          "subject": "Your notifications are now mobile",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 9 Jun 2025 05:06:08 +0000",
+          "seen": true,
+          "message_id": "<010101975314e969-74d62dee-ee84-4932-9734-67d0bde03847-000000@us-west-2.amazonses.com>"
+        },
+        "369": {
+          "uid": 369,
+          "subject": "Its time for your security check-up",
+          "from": "LastPass <replies@m.lastpass.com>",
+          "date": "Thu, 14 Aug 2025 09:05:58 -0500 (CDT)",
+          "seen": true,
+          "message_id": "<8722091.491666723.1755180358776@abmktmail-batch1a.marketo.org>"
+        },
+        "38": {
+          "uid": 38,
+          "subject": "[Slack] Entegrasources updates for the week of May 5th, 2024",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 13 May 2024 04:35:41 +0000",
+          "seen": true,
+          "message_id": "<0100018f703c284c-fcad7ab3-d78a-4685-a2a2-a1b38fcbe896-000000@email.amazonses.com>"
+        },
+        "191": {
+          "uid": 191,
+          "subject": "[Slack] Entegrasources updates for the week of December 22nd, 2024",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 30 Dec 2024 04:54:25 +0000",
+          "seen": false,
+          "message_id": "<0101019415ea523a-20b587ea-6140-4103-9a37-c3c73560fc72-000000@us-west-2.amazonses.com>"
+        },
+        "46": {
+          "uid": 46,
+          "subject": "[Slack] Entegrasources updates for the week of May 12th, 2024",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 20 May 2024 04:50:10 +0000",
+          "seen": true,
+          "message_id": "<0101018f9455ed6d-68cee9c4-176a-4ba8-9077-a1aadbe09f76-000000@us-west-2.amazonses.com>"
+        },
+        "241": {
+          "uid": 241,
+          "subject": "[Slack] Slackbot mentioned you in #Slackbot",
+          "from": "Slack <notification@slack.com>",
+          "date": "Mon, 3 Mar 2025 02:51:29 +0000",
+          "seen": false,
+          "message_id": "<0101019559ea6ae5-f4acf2fc-a319-4f18-a422-47c78d770efc-000000@us-west-2.amazonses.com>"
+        },
+        "302": {
+          "uid": 302,
+          "subject": "Slack account sign in from a new device",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 9 Jun 2025 05:05:48 +0000",
+          "seen": true,
+          "message_id": "<0100019753149866-21409408-544b-439d-ba3d-9cf3e36102db-000000@email.amazonses.com>"
+        },
+        "137": {
+          "uid": 137,
+          "subject": "[Slack] Asmita Aryal mentioned you in #general",
+          "from": "Slack <notification@slack.com>",
+          "date": "Fri, 4 Oct 2024 08:06:23 +0000",
+          "seen": false,
+          "message_id": "<010101925690ce6a-18c9bc2d-b333-4874-a231-129958b301dc-000000@us-west-2.amazonses.com>"
+        },
+        "16": {
+          "uid": 16,
+          "subject": "[Slack] Entegrasources updates for the week of April 14th, 2024",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 22 Apr 2024 04:19:39 +0000",
+          "seen": true,
+          "message_id": "<0101018f0407ebc8-39dce8ac-60bb-487e-96de-8fc1e7c32872-000000@us-west-2.amazonses.com>"
+        },
+        "395": {
+          "uid": 395,
+          "subject": "[Slack] Entegrasources updates for the week of September 14th, 2025",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Mon, 22 Sep 2025 05:09:40 +0000",
+          "seen": true,
+          "message_id": "<010101996fd3de5c-235bfb2c-b302-48f2-a0e1-034cc13a5d25-000000@us-west-2.amazonses.com>"
+        },
+        "153": {
+          "uid": 153,
+          "subject": "Discover game-changing productivity feature",
+          "from": "\"Slack\" <no-reply@email.slackhq.com>",
+          "date": "Tue, 29 Oct 2024 10:32:24 -0600",
+          "seen": false,
+          "message_id": "<43dd4ac4-639a-4bdf-8c49-3646062cf519@ind1s01mta678.xt.local>"
+        },
+        "201": {
+          "uid": 201,
+          "subject": "Jit Kumar Majhi just joined your workspace!",
+          "from": "Slack <feedback@slack.com>",
+          "date": "Wed, 8 Jan 2025 02:34:38 +0000",
+          "seen": false,
+          "message_id": "<0101019443c3932e-2594dddf-a0b7-4471-a6a9-d2a710871b2b-000000@us-west-2.amazonses.com>"
+        },
+        "407": {
+          "uid": 407,
+          "subject": "Item shared with you: \"lit pdf.pdf\"",
+          "from": "\"abhinav silwal (via Google Drive)\" <abhinavdon234@gmail.com>",
+          "date": "Fri, 10 Oct 2025 02:44:39 +0000",
+          "seen": true,
+          "message_id": "<autogen-java-e660ea57-7bbb-4f93-b35c-ba0a32c65e77@google.com>"
+        },
+        "443": {
+          "uid": 443,
+          "subject": "Secure link to log in to Claude.ai |  2025-11-13 15:50:04",
+          "from": "Anthropic <no-reply-pB84YsAVzDW6DGq-jvOM-g@mail.anthropic.com>",
+          "date": "Thu, 13 Nov 2025 10:05:04 +0000 (UTC)",
+          "seen": true,
+          "message_id": "<CYDZQS2WQ2WJcuSCh2eXAA@geopod-ismtpd-17>"
+        },
+        "426": {
+          "uid": 426,
+          "subject": "Secure link to log in to Claude.ai |  2025-11-03 13:33:08",
+          "from": "Anthropic <no-reply-EBnG6QzYtGRhuiK1qbFGmw@mail.anthropic.com>",
+          "date": "Mon, 03 Nov 2025 07:48:08 +0000 (UTC)",
+          "seen": true,
+          "message_id": "<nqqxc97mQXGIVnuAaoJ0Hw@geopod-ismtpd-39>"
+        }
+      },
+      "last_sync": "2025-11-30T14:10:46.328555300+00:00"
+    }
+  }
+}
